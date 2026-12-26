@@ -5,4 +5,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"bulk-export-strava-activities-for-garmin-connect","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"articles","h":262240,"c":"$Q2"}]]
-0:{"b":"t_hndigfHhBfx0dnJlpEk","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"hsdpePQ8JX0WYPlSPmjzJ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
