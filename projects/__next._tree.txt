@@ -9,4 +9,4 @@
 :HL["/images/projects/ocr-from-historical-documents.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
-0:{"b":"hsdpePQ8JX0WYPlSPmjzJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JMu4qXMqwphjUQux8l36B","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
