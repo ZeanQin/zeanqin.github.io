@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,53987,a=>{"use strict";var b=a.i(71645),c=a.i(67725);let d=()=>()=>{};a.s(["LocalDate",0,function({iso:a}){return(0,b.useSyncExternalStore)(d,()=>(0,c.p)(a),()=>(0,c.p)(a,"Australia/Melbourne"))}])}]);

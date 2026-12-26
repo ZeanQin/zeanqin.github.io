@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/2g86p6thzq-2i.css","style"]
+:HL["/_next/static/chunks/2hyez6-iwqpxs.css","style"]
+:HL["/_next/static/chunks/35y3t68iefqn6.css","style"]
+:HL["/_next/static/chunks/1c1ivp65s39yr.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"getting-mathjax-to-work","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"articles","h":262240,"c":"$Q2"}]]
+0:{"b":"t_hndigfHhBfx0dnJlpEk","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

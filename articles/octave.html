@@ -1,0 +1,365 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/_next/static/chunks/2g86p6thzq-2i.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/chunks/2hyez6-iwqpxs.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/chunks/35y3t68iefqn6.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/chunks/1c1ivp65s39yr.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/3b2e2hlmp0878.js"/><script src="/_next/static/chunks/2mq-pu4_mzyzw.js" async=""></script><script src="/_next/static/chunks/3nnrt5yd5iqw7.js" async=""></script><script src="/_next/static/chunks/1w998bag4a2ul.js" async=""></script><script src="/_next/static/chunks/turbopack-2lihmh2pdnr2x.js" async=""></script><script src="/_next/static/chunks/1br0gcjuc5j_v.js" async=""></script><script src="/_next/static/chunks/2hoj75f-uvsix.js" async=""></script><title>Basics of Octave - Zean Qin</title><meta name="description" content="The high level programming language for prototyping machine learning algorithms."/><link rel="icon" href="/favicon.ico"/><script src="/_next/static/chunks/0cz1d0mv5g_q7.js" noModule=""></script></head><body><div hidden=""><!--$--><!--/$--></div><nav class="navbar shadow-sm sticky-top navbar-light bg-light navbar-expand-lg"><div class="container"><div class="navbar-brand px-2 rounded"><a href="/"><span>ZEAN</span> <span class="font-weight-bold">QIN</span></a></div><button type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-collapse" class="navbar-toggler collapsed"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bars" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="svg-inline--fa fa-bars fa-w-14"><path fill="currentColor" d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"></path></svg></button><div id="nav-collapse" class="navbar-collapse collapse" style="display:none"><ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="/about">About</a></li><li class="nav-item"><a class="nav-link" href="/projects">Projects</a></li></ul><div class="navbar-nav ml-auto justify-content-end"><div class="search-wrapper w-100"><input type="search" placeholder="Type to search" autoComplete="off" class="search form-control" value=""/></div></div></div></div></nav><div><div class="page-title d-flex align-items-center justify-content-center bg-gradient"><span class="h2 text text-center text-light">Basics of Octave</span></div><div class="py-3 container"><div class="row"><div class="col-sm-9 col-12"><div class="nuxt-content"><h2 id="what-is-octave"><a href="#what-is-octave" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>What is Octave</h2>
+<p>A high level programming language for quickly prototyping and developing machine learning algorithms. Once the algorithms have been developed, they can be properly implemented in other programming languages such as C++, Java etc.</p>
+<h2 id="installation"><a href="#installation" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Installation</h2>
+<p>On Ubuntu, run</p>
+<p><code>sudo apt-get update &amp;&amp; sudo apt-get install octave</code></p>
+<h2 id="common-commands"><a href="#common-commands" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Common Commands</h2>
+<p>Documentation can be found here <a href="https://octave.org/doc/interpreter/" rel="nofollow noopener noreferrer" target="_blank">https://octave.org/doc/interpreter/</a>. Some common commands are,</p>
+<ul>
+<li><code>octave</code> starts the interpreter</li>
+<li><code>help &lt;functionname&gt;</code> displays documentation for a built in function. For example, <code>help plot</code> will bring up help information for plotting.</li>
+</ul>
+<h3 id="basic-operators"><a href="#basic-operators" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Basic operators</h3>
+<ul>
+<li><code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>^</code></li>
+<li><code>==</code>  - equality operator</li>
+<li><code>~=</code> - inequality operator</li>
+<li><code>&amp;&amp;</code> - the AND logical operator</li>
+<li><code>||</code> - the OR logical operator</li>
+<li><code>xor(&lt;number&gt;, &lt;number&gt;)</code> - the XOR operator</li>
+<li><code>,</code> - chain two commands and carry them out together. Mostly for putting multiple commands on the same line.</li>
+</ul>
+<h3 id="other-keywords"><a href="#other-keywords" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Other keywords</h3>
+<ul>
+<li><code>%</code> - comment</li>
+<li><code>;</code> - supress the print output</li>
+<li><code>0</code> means false and all other numbers mean true</li>
+</ul>
+<h3 id="functions"><a href="#functions" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Functions</h3>
+<ul>
+<li>
+<p><code>PS1(&#x27;&gt;&gt; &#x27;);</code> - change the octave prompt</p>
+</li>
+<li>
+<p><code>disp()</code> - print the value of a variable, or a string</p>
+</li>
+<li>
+<p><code>sprintf(&#x27;something %0.2f&#x27;, pi)</code> - print optional arguments under the control of the template string template and returns a string</p>
+</li>
+<li>
+<p><code>format</code> or <code>format options</code> such as <code>format long</code>, <code>format short</code> etc. changes the number of characters to be displayed</p>
+</li>
+<li>
+<p><code>sqrt()</code></p>
+</li>
+<li>
+<p><code>hist()</code> plot a histogram</p>
+</li>
+<li>
+<p><code>size(A)</code> or <code>size(A, DIM)</code> return a row vector with the size (number of elements) of each dimension for the object A. When given a second argument, DIM, return the size of the corresponding dimension.</p>
+</li>
+<li>
+<p><code>length()</code> Return the length of the object A. The length is 0 for empty objects, 1 for scalars, and the number of elements for vectors.  For matrix or N-dimensional objects, the length is the number of elements along the largest dimension (equivalent to &#x27;max (size (A))&#x27;).</p>
+</li>
+<li>
+<p><code>max(X)</code> - Find maximum values in the array X. For a vector argument, return the maximum value.  For a matrix argument, return a row vector with the maximum value of each column.  For a multi-dimensional array, &#x27;max&#x27; operates along the first non-singleton dimension.</p>
+</li>
+<li>
+<p><strong><code>magic(N)</code></strong></p>
+<p>  Create an N-by-N magic square.</p>
+<p>  A magic square is an arrangement of the integers &#x27;1:n^2&#x27; such that
+the row sums, column sums, and diagonal sums are all equal to the
+same value.</p>
+<p>  Note: N must be a scalar greater than or equal to 3.  If you supply
+N less than 3, magic returns either a nonmagic square, or else the
+degenerate magic squares 1 and [].</p>
+</li>
+<li>
+<p><strong><code>find(N)</code></strong></p>
+</li>
+<li>
+<p><strong><code>flipud(X)</code></strong> - Flip the matrix upside down.</p>
+</li>
+</ul>
+<p>Implementation of bash commands</p>
+<ul>
+<li><code>pwd</code> shows the current working directory</li>
+<li><code>cd</code></li>
+<li><code>ls</code></li>
+<li><code>quit</code> or <code>exit</code> exit Octave</li>
+</ul>
+<h3 id="common-tasks"><a href="#common-tasks" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Common tasks</h3>
+<ul>
+<li><code>a = 1</code>, <code>a = pi</code> - define variable a and assign it a number</li>
+<li><code>a = &#x27;hi&#x27;</code> - string assignment</li>
+</ul>
+<h3 id="matrix"><a href="#matrix" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Matrix</h3>
+<p>Define a matrix</p>
+<ul>
+<li><code>A = [1, 2; 3 4; 5 6;]</code> defines a 3 x 2 matrix</li>
+<li><code>A = [1 2 3;]</code> defines a 1 x 3 matrix</li>
+<li><code>A = ones(2, 3)</code> generates a 2 x 3 matrix of all ones</li>
+<li><code>A = zeros(2, 3)</code> generates a 2 x 3 matrix of all zeros</li>
+<li><code>A = rand(2, 3)</code> generates a 2 x 3 matrix of random numbers drawn uniformly between 0 and 1</li>
+<li><code>A = randn(2, 3)</code> generates a 2 x 3 matrix of random numbers drawn from gaussian distribution with mean zero and variance one</li>
+<li><code>eye(4)</code> - generates a 4 x 4 identity matrix</li>
+</ul>
+<p>Define a vector</p>
+<ul>
+<li><code>v = [1; 2; 3;]</code> defines a vector</li>
+<li><code>v = 1:0.1:2</code> defines a row vector (also 1 x 11 matrix), with each number increasing by 0.1</li>
+<li><code>v = 1:6</code> defines a row vector (also 1 x 6 matrix)</li>
+</ul>
+<h2 id="move-data-around"><a href="#move-data-around" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Move data around</h2>
+<p>Load data from file and save data to disk,</p>
+<ul>
+<li><code>load file</code> or <code>load(&#x27;&lt;filename&gt;.ext&#x27;)</code> loads a file</li>
+<li><code>who</code> shows the variables in memory</li>
+<li><code>whos</code> shows the variables in memory with more details</li>
+<li><code>clear</code> or <code>clear &lt;variable_name&gt;</code> to remove all variables or a particular variable from the memory</li>
+<li><code>&lt;vector_name&gt;(1:10)</code> takes the first 10 rows of the vector</li>
+<li><code>save &lt;filename&gt;.mat &lt;variable_name&gt;</code> save values in variable to file on disk</li>
+<li><code>save &lt;filename&gt;.txt &lt;variable_name&gt; -asci</code> save values in variable to file on disk that is human readable</li>
+</ul>
+<p>Data indexing,</p>
+<ul>
+<li><code>&lt;matrix_variable&gt;(1, 2)</code> get the value at row 1 and column 2</li>
+<li><code>&lt;matrix_variable&gt;(2, :)</code> get the all values in the second row</li>
+<li><code>&lt;matrix_variable&gt;(:, 2)</code> get the all values in the second column</li>
+<li><code>&lt;matrix_variable&gt;([1, 3], :)</code> from row 1 and row 3, get all columns</li>
+<li><code>&lt;matrix_variable&gt;(:, 2) = [1; 2; 3;]</code> replace the second column with the new vector</li>
+<li><code>A = [A, [100; 101; 102]]</code> append a vector to the right of matrix A</li>
+<li><code>A(:)</code> put all elements of A into a single column vector</li>
+<li><code>C = [A B]</code> or <code>C = [A, B]</code> concatinating A and B by putting B on the right side of A</li>
+<li><code>C = [A : B]</code> concatinating A and B by putting B at the bottom of A</li>
+<li><code>A(:)</code> - Turn matrix into a vector.</li>
+</ul>
+<h2 id="compute-on-data"><a href="#compute-on-data" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Compute on data</h2>
+<ul>
+<li><code>A * B</code></li>
+<li><code>A .* B</code> - element-wise multiplication; multiple each element in A by the corresponding element in B</li>
+<li><code>A .^ 2</code> - element-wise squaring of A; take the sqaure of each element in A</li>
+<li><code>1 ./ A</code> - element-wise inverse of A; calculate the inverse of each element in A</li>
+<li><code>-X</code> or <code>-1 * X</code> - element-wise negative of X</li>
+<li><code>X&#x27;</code> - Transpose X.</li>
+<li><code>[val, ind] = max(a)</code> - Get the max value and its index from the vector a.</li>
+<li><code>a &lt; 3</code> - Do element-wise comparison</li>
+<li><code>find(a &lt; 3)</code> - Get the index of the elements in vector a that are smaller than 3</li>
+<li><code>max(rand(3), rand(3))</code> - Take the element-wise of two random 3 x 3 matrices.</li>
+<li><code>max(A, [], 1)</code> - Take the max value of each column in matrix A.</li>
+<li><code>max(max(A))</code> - Find the single biggest value in matrix A.</li>
+<li><code>sum(A, 1)</code>, <code>sum(A, 2)</code>, <code>sum(sum(magic(9) .* eye(9)))</code> - Find the sum of each column, row or diagonal of matrix.</li>
+</ul>
+<blockquote>
+<p>The period (i.e. <code>.</code>) is usually used to denote element wise operations in Octave.</p>
+</blockquote>
+<ul>
+<li>
+<p><code>log(X)</code> - compute the natural logarithm, <code>ln(x)</code>, for each element of X</p>
+</li>
+<li>
+<p><code>exp(X)</code> - compute <code>e^x</code> for each element of X</p>
+</li>
+<li>
+<p><code>abs(X)</code> - compute the absolute value of each element in X</p>
+</li>
+<li>
+<p><code>find(X)</code></p>
+</li>
+<li>
+<p><code>sum(y)</code></p>
+<p>  Sum of elements along dimension DIM.</p>
+<p>  If DIM is omitted, it defaults to the first non-singleton
+dimension.</p>
+</li>
+<li>
+<p><code>prod(y)</code> - Return the product of all elements in y.</p>
+</li>
+<li>
+<p><code>floor(y)</code> - Round down the elements of y.</p>
+</li>
+<li>
+<p><code>ceil(y)</code> - Round up the elements of y.</p>
+</li>
+<li>
+<p><code>pinv(X)</code> - Get the inverse of the matrix X.</p>
+</li>
+</ul>
+<h2 id="plotting"><a href="#plotting" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Plotting</h2>
+<blockquote>
+<p>check <code>help plot</code> for more details</p>
+</blockquote>
+<ul>
+<li>
+<p><code>plot(x, y, &#x27;r&#x27;)</code></p>
+</li>
+<li>
+<p><code>hold on;</code></p>
+<p>  Retain plot data and settings so that subsequent plot commands
+are displayed on a single graph.  Line color and line style
+are advanced for each new plot added.</p>
+</li>
+<li>
+<p><code>xlabel(&#x27;time&#x27;)</code>, <code>ylabel(&#x27;value&#x27;)</code> - Set the labels along x and y axises</p>
+</li>
+<li>
+<p><code>legend(&#x27;sin&#x27;, &#x27;cos&#x27;)</code> - Add legends</p>
+</li>
+<li>
+<p><code>title(&#x27;my plot&#x27;)</code> - Add title to figure</p>
+</li>
+<li>
+<p><code>print -dpng &#x27;myPlot.png&#x27;</code> - Save the plot.</p>
+</li>
+<li>
+<p><code>close</code> - Close the current figure.</p>
+</li>
+<li>
+<p><code>axis([0.5 1 -1 1])</code> - Zoom the x axis to be from 0.5 to 1 and set the y axis to be from -1 to 1</p>
+</li>
+<li>
+<p><code>clf</code> - clear a figure</p>
+</li>
+<li>
+<p>Two figures</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>figure(1);
+plot(x, y1);
+figure(2);
+plot(x, y2);
+</code></pre></div>
+</li>
+<li>
+<p><code>subplot()</code></p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>% divide plot into a 1 x 2 grid, access first element
+subplot(1, 2, 1);
+plot(x, y1);
+
+% access second element
+subplot(1, 2, 2);
+plot(x, y2);
+</code></pre></div>
+</li>
+<li>
+<p><code>imagesc(A)</code></p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>A = magic(5);
+
+% for visualising a matrix
+% running 3 commands at a time: plot matrix, add color bar and color map.
+% use comma to chain function calls
+imagesc(A), colorbar, colormap gray;
+</code></pre></div>
+</li>
+</ul>
+<h2 id="control-statements"><a href="#control-statements" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>Control statements</h2>
+<ul>
+<li>
+<p><code>for</code> loop</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>indicies = 1:10;
+for i = indicies,
+    disp(i);
+end;
+</code></pre></div>
+</li>
+<li>
+<p><code>while</code> loop</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>v = rand(10, 1);
+i = 1;
+while i &lt;= 5,
+    v(i) = 100;
+    i = i + 1;
+end;
+</code></pre></div>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>v = rand(10, 1)
+
+i = 1;
+while true,
+    v(i) = 999;
+    i = i + 1;
+    if i == 6,
+        break;
+    end;
+
+end;
+</code></pre></div>
+</li>
+<li>
+<p><code>if ... else ...</code></p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>i = 2;
+
+if i == 1,
+    disp(&#x27;The value is 1.&#x27;);
+elseif i == 2,
+    disp(&#x27;The value is 2.&#x27;);
+else
+    disp(&#x27;The value is not one or two&#x27;);
+end;
+</code></pre></div>
+</li>
+<li>
+<p>Functions</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>% create a file with the function name as the file name such as `squarethisnumber.m`, then inside it,
+
+function y = squarethisnumber(x)
+
+y = x^2;
+</code></pre></div>
+<p>  then the function can be invoked as following in the same directory,</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>squarethisnumber(5);
+</code></pre></div>
+<blockquote>
+<p>use <code>addpath(&lt;path&gt;);</code> to tell Octave where to look for function files.</p>
+</blockquote>
+<p>  A function can return multiple parameters, for example inside the file <code>squareAndCubeThisNumber.m</code>,</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>function [y1, y2] = squareAndCubeThisNumber(x)
+
+y1 = x^2;
+y2 = x^3;
+</code></pre></div>
+<p>  then it can be invoked as,</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>[a, b] = squareAndCubeThisNumber(5);
+</code></pre></div>
+<p>  As a complete example, assume we have the training set as below,</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th align="left">x</th><th align="left">y</th></tr></thead><tbody><tr><td align="left">1</td><td align="left">1</td></tr><tr><td align="left">2</td><td align="left">2</td></tr><tr><td align="left">3</td><td align="left">3</td></tr></tbody></table>
+<p>  and the form of the hypothesis is <code>h(x) = Θ0 + Θ1x</code>.</p>
+<p>  Then,</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>% the design matrix
+X = [1 1; 1 2; 1 3;];
+
+% the labels
+y = [1; 2; 3;];
+
+% Θ
+Θ = [0; 1;];
+
+% then the cost i.e. overall error for all training examples is
+J = costFunction(X, y, Θ);
+</code></pre></div>
+<p>  and <code>costFunction</code> will be defined in <code>costFunction.m</code> as,</p>
+<div class="nuxt-content-highlight"><pre class="language-text line-numbers"><code>function J = costFunction(X, y, theta)
+
+% X is the &quot;design matrix&quot; containing our training examples
+% y is the class labels
+
+m = size(X, 1);                        % number of training examples
+predictions = X * theta;               % predictions of hypothesis on all m examples
+squareErrors = (predictions - y) .^ 2; % squared errors
+
+J = 1/(2*m) * sum(squareErrors);
+</code></pre></div>
+</li>
+</ul>
+<h2 id="references"><a href="#references" aria-hidden="true" tab-index="-1"><span class="icon icon-link"></span></a>References</h2>
+<ol>
+<li><a href="http://wiki.octave.org/Octave_for_GNU/Linux" rel="nofollow noopener noreferrer" target="_blank">Octave for GNU/Linux</a></li>
+</ol></div></div><div class="col"><nav class="section-nav toc d-none d-sm-block"><ol><li class="toc2"><a href="#what-is-octave">What is Octave</a></li><li class="toc2"><a href="#installation">Installation</a></li><li class="toc2"><a href="#common-commands">Common Commands</a></li><li class="toc3"><a href="#basic-operators">Basic operators</a></li><li class="toc3"><a href="#other-keywords">Other keywords</a></li><li class="toc3"><a href="#functions">Functions</a></li><li class="toc3"><a href="#common-tasks">Common tasks</a></li><li class="toc3"><a href="#matrix">Matrix</a></li><li class="toc2"><a href="#move-data-around">Move data around</a></li><li class="toc2"><a href="#compute-on-data">Compute on data</a></li><li class="toc2"><a href="#plotting">Plotting</a></li><li class="toc2"><a href="#control-statements">Control statements</a></li><li class="toc2"><a href="#references">References</a></li></ol></nav></div></div><div class="row border-top align-items-center py-3"><div class="col-md-6"><a class="h5 d-inline-flex align-items-center" href="/articles/ml"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-left" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" class="mr-2 svg-inline--fa fa-chevron-left fa-w-10"><path fill="currentColor" d="M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z"></path></svg>Machine learning basics</a></div><div class="text-right col"><a class="h5 d-inline-flex align-items-center" href="/articles/git-commands">Common Git commands and configurations used in a day-to-day workflow<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="chevron-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" class="ml-2 svg-inline--fa fa-chevron-right fa-w-10"><path fill="currentColor" d="M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"></path></svg></a></div></div></div></div><!--$--><!--/$--><script id="_R_">(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push({"otherChunks":["static/chunks/3b2e2hlmp0878.js","static/chunks/2mq-pu4_mzyzw.js","static/chunks/3nnrt5yd5iqw7.js","static/chunks/1w998bag4a2ul.js"],"runtimeModuleIds":[94553]});</script><script src="/_next/static/chunks/3b2e2hlmp0878.js" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:\"/_next/static/chunks/1br0gcjuc5j_v.js\"\n3:I[72379,[\"$2\"],\"ProgressBar\"]\n4:I[93963,[\"$2\"],\"Header\"]\n5:I[39756,[\"$2\"],\"default\"]\n6:I[37457,[\"$2\"],\"default\"]\n7:\"/_next/static/chunks/2hoj75f-uvsix.js\"\n8:I[22016,[\"$2\",\"$7\"],\"\"]\ne:I[97367,[\"$2\"],\"OutletBoundary\"]\nf:\"$Sreact.suspense\"\n11:\"ViewportBoundary\"\n12:I[97367,[\"$2\"],\"$11\"]\n14:\"MetadataBoundary\"\n15:I[97367,[\"$2\"],\"$14\"]\n17:I[68027,[\"$2\"],\"default\",1]\n:HL[\"/_next/static/chunks/2g86p6thzq-2i.css\",\"style\"]\n:HL[\"/_next/static/chunks/2hyez6-iwqpxs.css\",\"style\"]\n:HL[\"/_next/static/chunks/35y3t68iefqn6.css\",\"style\"]\n:HL[\"/_next/static/chunks/1c1ivp65s39yr.css\",\"style\"]\na:X\nc:[[\"children\",{\"s\":\"__PAGE__\",\"h\":512,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[\"$Ld\",[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/2hoj75f-uvsix.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$Le\",null,{\"children\":[\"$\",\"$f\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@10\"}]}]]}],\"p\":false,\"v\":null}}]]\nb:[[\"children\",{\"s\":{\"n\":\"id\",\"t\":\"d\",\"k\":\"octave\",\"s\":[]},\"h\":131584,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L5\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L6\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$a\"},\"c\":\"$Qc\"}]]\n9:[[\"children\",{\"s\":\"articles\",\"h\":262656,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L5\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L6\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],\"p\":false,\"v\":\"$a\"},\"c\":\"$Qb\"}]]\n"])</script><script>self.__next_f.push([1,"0:{\"P\":null,\"c\":[\"\",\"articles\",\"octave\"],\"q\":\"\",\"i\":false,\"t\":{\"t\":{\"s\":\"\",\"h\":262672,\"d\":{\"r\":[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2g86p6thzq-2i.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2hyez6-iwqpxs.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/35y3t68iefqn6.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/1c1ivp65s39yr.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/1br0gcjuc5j_v.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"children\":[\"$\",\"body\",null,{\"children\":[[\"$\",\"$L3\",null,{}],[\"$\",\"$L4\",null,{}],[\"$\",\"$L5\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L6\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"div\",null,{\"className\":\"error-page\",\"children\":[[\"$\",\"svg\",null,{\"xmlns\":\"http://www.w3.org/2000/svg\",\"width\":\"90\",\"height\":\"90\",\"fill\":\"#DBE1EC\",\"viewBox\":\"0 0 48 48\",\"children\":[\"$\",\"path\",null,{\"d\":\"M22 30h4v4h-4zm0-16h4v12h-4zm1.99-10C12.94 4 4 12.95 4 24s8.94 20 19.99 20S44 35.05 44 24 35.04 4 23.99 4zM24 40c-8.84 0-16-7.16-16-16S15.16 8 24 8s16 7.16 16 16-7.16 16-16 16z\"}]}],[\"$\",\"div\",null,{\"className\":\"error-title\",\"children\":\"This page could not be found\"}],[\"$\",\"p\",null,{\"children\":[\"$\",\"$L8\",null,{\"href\":\"/\",\"children\":\"Back to the home page\"}]}]]}],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]}]]}],\"p\":false,\"v\":null},\"c\":\"$Q9\"},\"h\":{\"r\":[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L12\",null,{\"children\":\"$L13\"}],[\"$\",\"$L15\",null,{\"children\":[[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$f\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L16\"}]}],null]}],null]}],\"p\":false,\"v\":null}},\"m\":\"$undefined\",\"G\":[\"$17\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2g86p6thzq-2i.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2hyez6-iwqpxs.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/35y3t68iefqn6.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/1c1ivp65s39yr.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]]],\"S\":true,\"r\":\"$undefined\",\"s\":\"$undefined\",\"a\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"b\":\"t_hndigfHhBfx0dnJlpEk\"}\n"])</script><script>self.__next_f.push([1,"a:C\n"])</script><script>self.__next_f.push([1,"d:[\"$\",\"div\",null,{\"children\":[[\"$\",\"div\",null,{\"className\":\"page-title d-flex align-items-center justify-content-center bg-gradient\",\"children\":[\"$\",\"span\",null,{\"className\":\"h2 text text-center text-light\",\"children\":\"Basics of Octave\"}]}],[\"$\",\"div\",null,{\"className\":\"py-3 container\",\"children\":[[\"$\",\"div\",null,{\"className\":\"row\",\"children\":[[\"$\",\"div\",null,{\"className\":\"col-sm-9 col-12\",\"children\":[\"$\",\"div\",null,{\"className\":\"nuxt-content\",\"children\":[[\"$\",\"h2\",\"0\",{\"id\":\"what-is-octave\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#what-is-octave\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"What is Octave\"]}],\"\\n\",[\"$\",\"p\",\"2\",{\"children\":\"A high level programming language for quickly prototyping and developing machine learning algorithms. Once the algorithms have been developed, they can be properly implemented in other programming languages such as C++, Java etc.\"}],\"\\n\",[\"$\",\"h2\",\"4\",{\"id\":\"installation\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#installation\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Installation\"]}],\"\\n\",[\"$\",\"p\",\"6\",{\"children\":\"On Ubuntu, run\"}],\"\\n\",[\"$\",\"p\",\"8\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"sudo apt-get update \u0026\u0026 sudo apt-get install octave\"}]}],\"\\n\",[\"$\",\"h2\",\"10\",{\"id\":\"common-commands\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#common-commands\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Common Commands\"]}],\"\\n\",[\"$\",\"p\",\"12\",{\"children\":[\"Documentation can be found here \",[\"$\",\"a\",\"1\",{\"href\":\"https://octave.org/doc/interpreter/\",\"rel\":\"nofollow noopener noreferrer\",\"target\":\"_blank\",\"children\":\"https://octave.org/doc/interpreter/\"}],\". Some common commands are,\"]}],\"\\n\",[\"$\",\"ul\",\"14\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"octave\"}],\" starts the interpreter\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"help \u003cfunctionname\u003e\"}],\" displays documentation for a built in function. For example, \",[\"$\",\"code\",\"2\",{\"children\":\"help plot\"}],\" will bring up help information for plotting.\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"h3\",\"16\",{\"id\":\"basic-operators\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#basic-operators\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Basic operators\"]}],\"\\n\",[\"$\",\"ul\",\"18\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"+\"}],\", \",[\"$\",\"code\",\"2\",{\"children\":\"-\"}],\", \",[\"$\",\"code\",\"4\",{\"children\":\"*\"}],\", \",[\"$\",\"code\",\"6\",{\"children\":\"/\"}],\", \",[\"$\",\"code\",\"8\",{\"children\":\"^\"}]]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"==\"}],\"  - equality operator\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"~=\"}],\" - inequality operator\"]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"\u0026\u0026\"}],\" - the AND logical operator\"]}],\"\\n\",[\"$\",\"li\",\"9\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"||\"}],\" - the OR logical operator\"]}],\"\\n\",[\"$\",\"li\",\"11\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"xor(\u003cnumber\u003e, \u003cnumber\u003e)\"}],\" - the XOR operator\"]}],\"\\n\",[\"$\",\"li\",\"13\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\",\"}],\" - chain two commands and carry them out together. Mostly for putting multiple commands on the same line.\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"h3\",\"20\",{\"id\":\"other-keywords\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#other-keywords\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Other keywords\"]}],\"\\n\",[\"$\",\"ul\",\"22\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"%\"}],\" - comment\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\";\"}],\" - supress the print output\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"0\"}],\" means false and all other numbers mean true\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"h3\",\"24\",{\"id\":\"functions\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#functions\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Functions\"]}],\"\\n\",[\"$\",\"ul\",\"26\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"PS1('\u003e\u003e ');\"}],\" - change the octave prompt\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"disp()\"}],\" - print the value of a variable, or a string\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"sprintf('something %0.2f', pi)\"}],\" - print optional arguments under the control of the template string template and returns a string\"]}],\"\\n\"]}],\"\\n\",\"$L18\",\"\\n\",\"$L19\",\"\\n\",\"$L1a\",\"\\n\",\"$L1b\",\"\\n\",\"$L1c\",\"\\n\",\"$L1d\",\"\\n\",\"$L1e\",\"\\n\",\"$L1f\",\"\\n\",\"$L20\",\"\\n\"]}],\"\\n\",\"$L21\",\"\\n\",\"$L22\",\"\\n\",\"$L23\",\"\\n\",\"$L24\",\"\\n\",\"$L25\",\"\\n\",\"$L26\",\"\\n\",\"$L27\",\"\\n\",\"$L28\",\"\\n\",\"$L29\",\"\\n\",\"$L2a\",\"\\n\",\"$L2b\",\"\\n\",\"$L2c\",\"\\n\",\"$L2d\",\"\\n\",\"$L2e\",\"\\n\",\"$L2f\",\"\\n\",\"$L30\",\"\\n\",\"$L31\",\"\\n\",\"$L32\",\"\\n\",\"$L33\",\"\\n\",\"$L34\",\"\\n\",\"$L35\",\"\\n\",\"$L36\",\"\\n\",\"$L37\",\"\\n\",\"$L38\",\"\\n\",\"$L39\"]}]}],\"$L3a\"]}],\"$L3b\"]}]]}]\n"])</script><script>self.__next_f.push([1,"3e:I[89749,[\"$2\",\"$7\"],\"Toc\"]\n18:[\"$\",\"li\",\"7\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"format\"}],\" or \",[\"$\",\"code\",\"2\",{\"children\":\"format options\"}],\" such as \",[\"$\",\"code\",\"4\",{\"children\":\"format long\"}],\", \",[\"$\",\"code\",\"6\",{\"children\":\"format short\"}],\" etc. changes the number of characters to be displayed\"]}],\"\\n\"]}]\n19:[\"$\",\"li\",\"9\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"sqrt()\"}]}],\"\\n\"]}]\n1a:[\"$\",\"li\",\"11\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"hist()\"}],\" plot a histogram\"]}],\"\\n\"]}]\n1b:[\"$\",\"li\",\"13\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"size(A)\"}],\" or \",[\"$\",\"code\",\"2\",{\"children\":\"size(A, DIM)\"}],\" return a row vector with the size (number of elements) of each dimension for the object A. When given a second argument, DIM, return the size of the corresponding dimension.\"]}],\"\\n\"]}]\n1c:[\"$\",\"li\",\"15\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"length()\"}],\" Return the length of the object A. The length is 0 for empty objects, 1 for scalars, and the number of elements for vectors.  For matrix or N-dimensional objects, the length is the number of elements along the largest dimension (equivalent to 'max (size (A))').\"]}],\"\\n\"]}]\n1d:[\"$\",\"li\",\"17\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"max(X)\"}],\" - Find maximum values in the array X. For a vector argument, return the maximum value.  For a matrix argument, return a row vector with the maximum value of each column.  For a multi-dimensional array, 'max' operates along the first non-singleton dimension.\"]}],\"\\n\"]}]\n1e:[\"$\",\"li\",\"19\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"strong\",\"0\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"magic(N)\"}]}]}],\"\\n\",[\"$\",\"p\",\"3\",{\"children\":\"  Create an N-by-N magic square.\"}],\"\\n\",[\"$\",\"p\",\"5\",{\"children\":\"  A magic square is an arrangement of the integers '1:n^2' such that\\nthe row sums, column sums, and diagonal sums are all equal to the\\nsame value.\"}],\"\\n\",[\"$\",\"p\",\"7\",{\"children\":\"  Note: N must be a scalar greater than or equal to 3.  If you supply\\nN less than 3, magic returns either a nonmagic square, or else the\\ndegenerate magic squares 1 and [].\"}],\"\\n\"]}]\n1f:[\"$\",\"li\",\"21\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"strong\",\"0\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"find(N)\"}]}]}],\"\\n\"]}]\n20:[\"$\",\"li\",\"23\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"strong\",\"0\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"flipud(X)\"}]}],\" - Flip the matrix upside down.\"]}],\"\\n\"]}]\n21:[\"$\",\"p\",\"28\",{\"children\":\"Implementation of bash commands\"}]\n22:[\"$\",\"ul\",\"30\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"pwd\"}],\" shows the current working directory\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"cd\"}]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"ls\"}]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"quit\"}],\" or \",[\"$\",\"code\",\"2\",{\"children\":\"exit\"}],\" exit Octave\"]}],\"\\n\"]}]\n23:[\"$\",\"h3\",\"32\",{\"id\":\"common-tasks\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#common-tasks\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Common tasks\"]}]\n24:[\"$\",\"ul\",\"34\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"a = 1\"}],\", \",[\"$\",\"code\",\"2\",{\"children\":\"a = pi\"}],\" - define variable a and assign it a number\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"a = 'hi'\"}],\" - string assignment\"]}],\"\\n\"]}]\n25:[\"$\",\"h3\",\"36\",{\"id\":\"matrix\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#matrix\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Matrix\"]}]\n26:[\"$\",\"p\",\"38\",{\"children\":\"Define a matrix\"}]\n27:[\"$\",\"ul\",\"40\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A = [1, 2; 3 4; 5 6;]\"}],\" defines a 3 x 2 matrix\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A = [1 2 3;]\"}],\" defines a 1 x 3 matrix\"]}],\"\\n\",["])</script><script>self.__next_f.push([1,"\"$\",\"li\",\"5\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A = ones(2, 3)\"}],\" generates a 2 x 3 matrix of all ones\"]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A = zeros(2, 3)\"}],\" generates a 2 x 3 matrix of all zeros\"]}],\"\\n\",[\"$\",\"li\",\"9\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A = rand(2, 3)\"}],\" generates a 2 x 3 matrix of random numbers drawn uniformly between 0 and 1\"]}],\"\\n\",[\"$\",\"li\",\"11\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A = randn(2, 3)\"}],\" generates a 2 x 3 matrix of random numbers drawn from gaussian distribution with mean zero and variance one\"]}],\"\\n\",[\"$\",\"li\",\"13\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"eye(4)\"}],\" - generates a 4 x 4 identity matrix\"]}],\"\\n\"]}]\n28:[\"$\",\"p\",\"42\",{\"children\":\"Define a vector\"}]\n29:[\"$\",\"ul\",\"44\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"v = [1; 2; 3;]\"}],\" defines a vector\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"v = 1:0.1:2\"}],\" defines a row vector (also 1 x 11 matrix), with each number increasing by 0.1\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"v = 1:6\"}],\" defines a row vector (also 1 x 6 matrix)\"]}],\"\\n\"]}]\n2a:[\"$\",\"h2\",\"46\",{\"id\":\"move-data-around\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#move-data-around\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Move data around\"]}]\n2b:[\"$\",\"p\",\"48\",{\"children\":\"Load data from file and save data to disk,\"}]\n2c:[\"$\",\"ul\",\"50\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"load file\"}],\" or \",[\"$\",\"code\",\"2\",{\"children\":\"load('\u003cfilename\u003e.ext')\"}],\" loads a file\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"who\"}],\" shows the variables in memory\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"whos\"}],\" shows the variables in memory with more details\"]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"clear\"}],\" or \",[\"$\",\"code\",\"2\",{\"children\":\"clear \u003cvariable_name\u003e\"}],\" to remove all variables or a particular variable from the memory\"]}],\"\\n\",[\"$\",\"li\",\"9\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"\u003cvector_name\u003e(1:10)\"}],\" takes the first 10 rows of the vector\"]}],\"\\n\",[\"$\",\"li\",\"11\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"save \u003cfilename\u003e.mat \u003cvariable_name\u003e\"}],\" save values in variable to file on disk\"]}],\"\\n\",[\"$\",\"li\",\"13\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"save \u003cfilename\u003e.txt \u003cvariable_name\u003e -asci\"}],\" save values in variable to file on disk that is human readable\"]}],\"\\n\"]}]\n2d:[\"$\",\"p\",\"52\",{\"children\":\"Data indexing,\"}]\n"])</script><script>self.__next_f.push([1,"2e:[\"$\",\"ul\",\"54\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"\u003cmatrix_variable\u003e(1, 2)\"}],\" get the value at row 1 and column 2\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"\u003cmatrix_variable\u003e(2, :)\"}],\" get the all values in the second row\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"\u003cmatrix_variable\u003e(:, 2)\"}],\" get the all values in the second column\"]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"\u003cmatrix_variable\u003e([1, 3], :)\"}],\" from row 1 and row 3, get all columns\"]}],\"\\n\",[\"$\",\"li\",\"9\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"\u003cmatrix_variable\u003e(:, 2) = [1; 2; 3;]\"}],\" replace the second column with the new vector\"]}],\"\\n\",[\"$\",\"li\",\"11\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A = [A, [100; 101; 102]]\"}],\" append a vector to the right of matrix A\"]}],\"\\n\",[\"$\",\"li\",\"13\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A(:)\"}],\" put all elements of A into a single column vector\"]}],\"\\n\",[\"$\",\"li\",\"15\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"C = [A B]\"}],\" or \",[\"$\",\"code\",\"2\",{\"children\":\"C = [A, B]\"}],\" concatinating A and B by putting B on the right side of A\"]}],\"\\n\",[\"$\",\"li\",\"17\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"C = [A : B]\"}],\" concatinating A and B by putting B at the bottom of A\"]}],\"\\n\",[\"$\",\"li\",\"19\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A(:)\"}],\" - Turn matrix into a vector.\"]}],\"\\n\"]}]\n"])</script><script>self.__next_f.push([1,"2f:[\"$\",\"h2\",\"56\",{\"id\":\"compute-on-data\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#compute-on-data\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Compute on data\"]}]\n"])</script><script>self.__next_f.push([1,"30:[\"$\",\"ul\",\"58\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"A * B\"}]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A .* B\"}],\" - element-wise multiplication; multiple each element in A by the corresponding element in B\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"A .^ 2\"}],\" - element-wise squaring of A; take the sqaure of each element in A\"]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"1 ./ A\"}],\" - element-wise inverse of A; calculate the inverse of each element in A\"]}],\"\\n\",[\"$\",\"li\",\"9\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"-X\"}],\" or \",[\"$\",\"code\",\"2\",{\"children\":\"-1 * X\"}],\" - element-wise negative of X\"]}],\"\\n\",[\"$\",\"li\",\"11\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"X'\"}],\" - Transpose X.\"]}],\"\\n\",[\"$\",\"li\",\"13\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"[val, ind] = max(a)\"}],\" - Get the max value and its index from the vector a.\"]}],\"\\n\",[\"$\",\"li\",\"15\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"a \u003c 3\"}],\" - Do element-wise comparison\"]}],\"\\n\",[\"$\",\"li\",\"17\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"find(a \u003c 3)\"}],\" - Get the index of the elements in vector a that are smaller than 3\"]}],\"\\n\",[\"$\",\"li\",\"19\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"max(rand(3), rand(3))\"}],\" - Take the element-wise of two random 3 x 3 matrices.\"]}],\"\\n\",[\"$\",\"li\",\"21\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"max(A, [], 1)\"}],\" - Take the max value of each column in matrix A.\"]}],\"\\n\",[\"$\",\"li\",\"23\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"max(max(A))\"}],\" - Find the single biggest value in matrix A.\"]}],\"\\n\",[\"$\",\"li\",\"25\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"sum(A, 1)\"}],\", \",[\"$\",\"code\",\"2\",{\"children\":\"sum(A, 2)\"}],\", \",[\"$\",\"code\",\"4\",{\"children\":\"sum(sum(magic(9) .* eye(9)))\"}],\" - Find the sum of each column, row or diagonal of matrix.\"]}],\"\\n\"]}]\n"])</script><script>self.__next_f.push([1,"31:[\"$\",\"blockquote\",\"60\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"The period (i.e. \",[\"$\",\"code\",\"1\",{\"children\":\".\"}],\") is usually used to denote element wise operations in Octave.\"]}],\"\\n\"]}]\n"])</script><script>self.__next_f.push([1,"32:[\"$\",\"ul\",\"62\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"log(X)\"}],\" - compute the natural logarithm, \",[\"$\",\"code\",\"2\",{\"children\":\"ln(x)\"}],\", for each element of X\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"exp(X)\"}],\" - compute \",[\"$\",\"code\",\"2\",{\"children\":\"e^x\"}],\" for each element of X\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"abs(X)\"}],\" - compute the absolute value of each element in X\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"find(X)\"}]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"9\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"sum(y)\"}]}],\"\\n\",[\"$\",\"p\",\"3\",{\"children\":\"  Sum of elements along dimension DIM.\"}],\"\\n\",[\"$\",\"p\",\"5\",{\"children\":\"  If DIM is omitted, it defaults to the first non-singleton\\ndimension.\"}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"11\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"prod(y)\"}],\" - Return the product of all elements in y.\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"13\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"floor(y)\"}],\" - Round down the elements of y.\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"15\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"ceil(y)\"}],\" - Round up the elements of y.\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"17\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"pinv(X)\"}],\" - Get the inverse of the matrix X.\"]}],\"\\n\"]}],\"\\n\"]}]\n"])</script><script>self.__next_f.push([1,"33:[\"$\",\"h2\",\"64\",{\"id\":\"plotting\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#plotting\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Plotting\"]}]\n34:[\"$\",\"blockquote\",\"66\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"check \",[\"$\",\"code\",\"1\",{\"children\":\"help plot\"}],\" for more details\"]}],\"\\n\"]}]\n"])</script><script>self.__next_f.push([1,"35:[\"$\",\"ul\",\"68\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"plot(x, y, 'r')\"}]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"hold on;\"}]}],\"\\n\",[\"$\",\"p\",\"3\",{\"children\":\"  Retain plot data and settings so that subsequent plot commands\\nare displayed on a single graph.  Line color and line style\\nare advanced for each new plot added.\"}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"xlabel('time')\"}],\", \",[\"$\",\"code\",\"2\",{\"children\":\"ylabel('value')\"}],\" - Set the labels along x and y axises\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"legend('sin', 'cos')\"}],\" - Add legends\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"9\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"title('my plot')\"}],\" - Add title to figure\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"11\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"print -dpng 'myPlot.png'\"}],\" - Save the plot.\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"13\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"close\"}],\" - Close the current figure.\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"15\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"axis([0.5 1 -1 1])\"}],\" - Zoom the x axis to be from 0.5 to 1 and set the y axis to be from -1 to 1\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"17\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"clf\"}],\" - clear a figure\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"19\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":\"Two figures\"}],\"\\n\",[\"$\",\"div\",\"3\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"figure(1);\\nplot(x, y1);\\nfigure(2);\\nplot(x, y2);\\n\"}]}]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"21\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"subplot()\"}]}],\"\\n\",[\"$\",\"div\",\"3\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"% divide plot into a 1 x 2 grid, access first element\\nsubplot(1, 2, 1);\\nplot(x, y1);\\n\\n% access second element\\nsubplot(1, 2, 2);\\nplot(x, y2);\\n\"}]}]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"23\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"imagesc(A)\"}]}],\"\\n\",[\"$\",\"div\",\"3\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"A = magic(5);\\n\\n% for visualising a matrix\\n% running 3 commands at a time: plot matrix, add color bar and color map.\\n% use comma to chain function calls\\nimagesc(A), colorbar, colormap gray;\\n\"}]}]}],\"\\n\"]}],\"\\n\"]}]\n"])</script><script>self.__next_f.push([1,"36:[\"$\",\"h2\",\"70\",{\"id\":\"control-statements\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#control-statements\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"Control statements\"]}]\n"])</script><script>self.__next_f.push([1,"37:[\"$\",\"ul\",\"72\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"for\"}],\" loop\"]}],\"\\n\",[\"$\",\"div\",\"3\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"indicies = 1:10;\\nfor i = indicies,\\n    disp(i);\\nend;\\n\"}]}]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"3\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[[\"$\",\"code\",\"0\",{\"children\":\"while\"}],\" loop\"]}],\"\\n\",[\"$\",\"div\",\"3\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"v = rand(10, 1);\\ni = 1;\\nwhile i \u003c= 5,\\n    v(i) = 100;\\n    i = i + 1;\\nend;\\n\"}]}]}],\"\\n\",[\"$\",\"div\",\"5\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"v = rand(10, 1)\\n\\ni = 1;\\nwhile true,\\n    v(i) = 999;\\n    i = i + 1;\\n    if i == 6,\\n        break;\\n    end;\\n\\nend;\\n\"}]}]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"5\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"$\",\"code\",\"0\",{\"children\":\"if ... else ...\"}]}],\"\\n\",[\"$\",\"div\",\"3\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"i = 2;\\n\\nif i == 1,\\n    disp('The value is 1.');\\nelseif i == 2,\\n    disp('The value is 2.');\\nelse\\n    disp('The value is not one or two');\\nend;\\n\"}]}]}],\"\\n\"]}],\"\\n\",[\"$\",\"li\",\"7\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":\"Functions\"}],\"\\n\",[\"$\",\"div\",\"3\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"% create a file with the function name as the file name such as `squarethisnumber.m`, then inside it,\\n\\nfunction y = squarethisnumber(x)\\n\\ny = x^2;\\n\"}]}]}],\"\\n\",[\"$\",\"p\",\"5\",{\"children\":\"  then the function can be invoked as following in the same directory,\"}],\"\\n\",[\"$\",\"div\",\"7\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"squarethisnumber(5);\\n\"}]}]}],\"\\n\",[\"$\",\"blockquote\",\"9\",{\"children\":[\"\\n\",[\"$\",\"p\",\"1\",{\"children\":[\"use \",[\"$\",\"code\",\"1\",{\"children\":\"addpath(\u003cpath\u003e);\"}],\" to tell Octave where to look for function files.\"]}],\"\\n\"]}],\"\\n\",[\"$\",\"p\",\"11\",{\"children\":[\"  A function can return multiple parameters, for example inside the file \",[\"$\",\"code\",\"1\",{\"children\":\"squareAndCubeThisNumber.m\"}],\",\"]}],\"\\n\",[\"$\",\"div\",\"13\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"function [y1, y2] = squareAndCubeThisNumber(x)\\n\\ny1 = x^2;\\ny2 = x^3;\\n\"}]}]}],\"\\n\",[\"$\",\"p\",\"15\",{\"children\":\"  then it can be invoked as,\"}],\"\\n\",[\"$\",\"div\",\"17\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"[a, b] = squareAndCubeThisNumber(5);\\n\"}]}]}],\"\\n\",[\"$\",\"p\",\"19\",{\"children\":\"  As a complete example, assume we have the training set as below,\"}],\"\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\",[\"$\",\"table\",\"21\",{\"children\":[[\"$\",\"thead\",\"0\",{\"children\":[\"$\",\"tr\",\"0\",{\"children\":[[\"$\",\"th\",\"0\",{\"align\":\"left\",\"children\":\"x\"}],[\"$\",\"th\",\"1\",{\"align\":\"left\",\"children\":\"y\"}]]}]}],[\"$\",\"tbody\",\"1\",{\"children\":[[\"$\",\"tr\",\"0\",{\"children\":[[\"$\",\"td\",\"0\",{\"align\":\"left\",\"children\":\"1\"}],[\"$\",\"td\",\"1\",{\"align\":\"left\",\"children\":\"1\"}]]}],[\"$\",\"tr\",\"1\",{\"children\":[[\"$\",\"td\",\"0\",{\"align\":\"left\",\"children\":\"2\"}],[\"$\",\"td\",\"1\",{\"align\":\"left\",\"children\":\"2\"}]]}],[\"$\",\"tr\",\"2\",{\"children\":[[\"$\",\"td\",\"0\",{\"align\":\"left\",\"children\":\"3\"}],[\"$\",\"td\",\"1\",{\"align\":\"left\",\"children\":\"3\"}]]}]]}]]}],\"\\n\",[\"$\",\"p\",\"23\",{\"children\":[\"  and the form of the hypothesis is \",[\"$\",\"code\",\"1\",{\"children\":\"h(x) = Θ0 + Θ1x\"}],\".\"]}],\"\\n\",[\"$\",\"p\",\"25\",{\"children\":\"  Then,\"}],\"\\n\",[\"$\",\"div\",\"27\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"% the design matrix\\nX = [1 1; 1 2; 1 3;];\\n\\n% the labels\\ny = [1; 2; 3;];\\n\\n% Θ\\nΘ = [0; 1;];\\n\\n% then the cost i.e. overall error for all training examples is\\nJ = costFunction(X, y, Θ);\\n\"}]}]}],\"\\n\",[\"$\",\"p\",\"29\",{\"children\":[\"  and \",[\"$\",\"code\",\"1\",{\"children\":\"costFunction\"}],\" will be defined in \",\"$L3c\",\" as,\"]}],\"\\n\",\"$L3d\",\"\\n\"]}],\"\\n\"]}]\n"])</script><script>self.__next_f.push([1,"38:[\"$\",\"h2\",\"74\",{\"id\":\"references\",\"children\":[[\"$\",\"a\",\"0\",{\"href\":\"#references\",\"aria-hidden\":\"true\",\"tab-index\":-1,\"children\":[\"$\",\"span\",\"0\",{\"className\":\"icon icon-link\"}]}],\"References\"]}]\n39:[\"$\",\"ol\",\"76\",{\"children\":[\"\\n\",[\"$\",\"li\",\"1\",{\"children\":[\"$\",\"a\",\"0\",{\"href\":\"http://wiki.octave.org/Octave_for_GNU/Linux\",\"rel\":\"nofollow noopener noreferrer\",\"target\":\"_blank\",\"children\":\"Octave for GNU/Linux\"}]}],\"\\n\"]}]\n3a:[\"$\",\"div\",null,{\"className\":\"col\",\"children\":[\"$\",\"$L3e\",null,{\"toc\":[{\"id\":\"what-is-octave\",\"depth\":2,\"text\":\"What is Octave\"},{\"id\":\"installation\",\"depth\":2,\"text\":\"Installation\"},{\"id\":\"common-commands\",\"depth\":2,\"text\":\"Common Commands\"},{\"id\":\"basic-operators\",\"depth\":3,\"text\":\"Basic operators\"},{\"id\":\"other-keywords\",\"depth\":3,\"text\":\"Other keywords\"},{\"id\":\"functions\",\"depth\":3,\"text\":\"Functions\"},{\"id\":\"common-tasks\",\"depth\":3,\"text\":\"Common tasks\"},{\"id\":\"matrix\",\"depth\":3,\"text\":\"Matrix\"},{\"id\":\"move-data-around\",\"depth\":2,\"text\":\"Move data around\"},{\"id\":\"compute-on-data\",\"depth\":2,\"text\":\"Compute on data\"},{\"id\":\"plotting\",\"depth\":2,\"text\":\"Plotting\"},{\"id\":\"control-statements\",\"depth\":2,\"text\":\"Control statements\"},{\"id\":\"references\",\"depth\":2,\"text\":\"References\"}]}]}]\n"])</script><script>self.__next_f.push([1,"3b:[\"$\",\"div\",null,{\"className\":\"row border-top align-items-center py-3\",\"children\":[[\"$\",\"div\",null,{\"className\":\"col-md-6\",\"children\":[\"$\",\"$L8\",null,{\"href\":\"/articles/ml\",\"className\":\"h5 d-inline-flex align-items-center\",\"children\":[[\"$\",\"svg\",null,{\"aria-hidden\":\"true\",\"focusable\":\"false\",\"data-prefix\":\"fas\",\"data-icon\":\"chevron-left\",\"role\":\"img\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"viewBox\":\"0 0 320 512\",\"className\":\"mr-2 svg-inline--fa fa-chevron-left fa-w-10\",\"children\":[\"$\",\"path\",null,{\"fill\":\"currentColor\",\"d\":\"M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z\"}]}],\"Machine learning basics\"]}]}],[\"$\",\"div\",null,{\"className\":\"text-right col\",\"children\":[\"$\",\"$L8\",null,{\"href\":\"/articles/git-commands\",\"className\":\"h5 d-inline-flex align-items-center\",\"children\":[\"Common Git commands and configurations used in a day-to-day workflow\",[\"$\",\"svg\",null,{\"aria-hidden\":\"true\",\"focusable\":\"false\",\"data-prefix\":\"fas\",\"data-icon\":\"chevron-right\",\"role\":\"img\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"viewBox\":\"0 0 320 512\",\"className\":\"ml-2 svg-inline--fa fa-chevron-right fa-w-10\",\"children\":[\"$\",\"path\",null,{\"fill\":\"currentColor\",\"d\":\"M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z\"}]}]]}]}]]}]\n"])</script><script>self.__next_f.push([1,"3c:[\"$\",\"code\",\"3\",{\"children\":\"costFunction.m\"}]\n3d:[\"$\",\"div\",\"31\",{\"className\":\"nuxt-content-highlight\",\"children\":[\"$\",\"pre\",\"0\",{\"className\":\"language-text line-numbers\",\"children\":[\"$\",\"code\",\"0\",{\"children\":\"function J = costFunction(X, y, theta)\\n\\n% X is the \\\"design matrix\\\" containing our training examples\\n% y is the class labels\\n\\nm = size(X, 1);                        % number of training examples\\npredictions = X * theta;               % predictions of hypothesis on all m examples\\nsquareErrors = (predictions - y) .^ 2; % squared errors\\n\\nJ = 1/(2*m) * sum(squareErrors);\\n\"}]}]}]\n"])</script><script>self.__next_f.push([1,"13:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]\n"])</script><script>self.__next_f.push([1,"3f:I[27201,[\"$2\"],\"IconMark\"]\n10:null\n16:[[\"$\",\"title\",\"0\",{\"children\":\"Basics of Octave - Zean Qin\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"The high level programming language for prototyping machine learning algorithms.\"}],[\"$\",\"link\",\"2\",{\"rel\":\"icon\",\"href\":\"/favicon.ico\"}],[\"$\",\"$L3f\",\"3\",{}]]\n"])</script></body></html>
