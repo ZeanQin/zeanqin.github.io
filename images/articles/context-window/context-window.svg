@@ -1,0 +1,2601 @@
+<?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg width="2020px" height="2200px" viewBox="0 0 2020 2200"
+        style="transform-origin: 0px 0px 0px;" version="1.1"
+        xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style xmlns="http://www.w3.org/2000/svg" type="text/css"><![CDATA[@font-face{font-family:'Roboto';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'Roboto';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAACdsABIAAAAAQ1wAACcHAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbjXAcg1AGYD9TVEFUWgCBJAiBfgmfBhEMCr9ctwoLgRoAATYCJAOCMAQgBYRKByAMhU4bNT23iJr0QzJVVdUdCYodXtUTEU3TNE3TNAaL1XZ4vHYgErUTmax9UCjaJ5WqfdFo2jedrv0wGNovk6n9sVjaP5utHfHwY+7+5lDKWkElQZqIhZ4ePP8/7r998QB/CfVnjJDGmYlJqFIary7GcQk8CoyjdlSzmR5OQoMS2N7tSM9PbZ92iMuTHBhrwvamjlIdrA/Rc+j9GMY+cooqTfcc3IMobWVLpwfgvdqazS58YD0AZUSmnBi1Jowd2/FHmS1a286+KRLVQ9+EaKbhIYvmC+lLhEYlJ3zL9rpnwvNPeF1Io/A6qU0Vsy64a3PRAVeeUdfkXapzGeqoSu6d+8rkzwTafsB296jwMgeomCknzBoZuUrcsRP96X6+u2VoJA8sQSIKvEsn2ICfZz8aaEJ37/SX/r+TO6Z16OyWscblVG15fk+LB41jL65ZM8DcALUhopyu0S8JaOz+t/12N9o3aETNRFi3xEiqUe0lMqURkokcEhnQU5BFSg+STukT/W8T4/LBDEerwm7SpCw4FOZPA/Pa8m7z7M8Gt0ULJySAkUrn9utev6buUDm0rmaPekFOILIY0tv/GHOzP1ONG55dQ2KZUMSvwzLysEoSbxzNNJsOvz/bnAS0LREHuRFNTOdkZbCL6f126TywLgU+6JvhBigtAapC9PyPy4OahOpIVWLC67cQ4frbbnVNCgXSxLh8WpOTkASEIqa/j1uF2pZWzfQTdRrALVN5FbiOUG1SpYB8kH73eN787+/X2ttT/yfmiOiZZESlbcWmw3SiiGTmEkMJPvy69zOJM/1OSlMElMnO5Lws1dvQuHxYs+5HOsJIdty3GWlx+S/G1Z6AeI0JQijGg1VRnA6GqiiGftN/4pitqyjrvGwgozrfPhqs9G33FokPlOn/t/x5982b+dsavQ4wTUEXGl+aUGtcijN0YXJQP3EuMsSv34/fubpX3leVaIjoojqdIXRoJO8QLVLFEiQx/+F+7/lRbZWXHv0OL7DaRtG46QbS1hxF0+HAuuAfONsbRcXdfx3nARYVpvm4CzzBEY8kkX+1tsU0/tDEpJla8hRJDCFqDKLTqQcRzZmQFXLOFogfiAK4KaExL6To0dzuN0T8ED/csnppk0wiJFL5kfi/uZ1vS4jJRzz666ohEuIqYiWRL1LbQjxzbf42XgxFECbDvCAPA0sXLlxJpiQYUvP/lpp0VrI7uuswtQJ2LwwFQO+f2bV3ZkdrrYqfduXWJOuK5LpyWcldab16JTf5uuxrleVYXlhpLAEogOEEkOCE52dcr8f9/w47/2zzCakkFUK7zt4owE+s6CBbiEGKURME0cfu1caTnbp//aW87rpbUN60G84pb+8eVpSxrWTrkbBtuFsRZ8LUzbplTsUdKmOuqUnjmg0q+ISQOs9BHAqDxkkGRHARdmLYicD8BKYimqOeK3/kWVbYHxXm8mi7Wv0FRWKcadHsPSNznAXcXVYxHt7Pihx/ftiwwcm59rjPDm7yTh4Ae1y87U522nY4exI1Yz1r5SYX4P7HSetk172dOzh2brPfSSMR3k22azEUhe4upXgP/grSe8gP2G+p5CyHeCcVrOQw1/gBUSLS4FhkmVtQEA2tXUMWOM3j9yTzXOaQNJnvFLT9LNOsJOMQ3vLscl84x498xeLE5D9/OxeFCcv3r5G/3IKcSF2cO16pD299jY/ZwZ93wg+d2ITDoK1lt3+CQKhiMRi7xLucuDigKpq/OGHT4Y5+TnLagGYGyen1dTQFqUwKbFJXCA/D7cjxnl2aOQ9sNzRTsp9lDNWV/39Yryhf21VwocJEiBIjSYo0GbLkyFOgTLkKlapUq1GnUas2VqzZcuRskWKaAQGqwGB2pBuwD1w/zNZIcjpfCB8eYbwcNoXYFjlVTCBbHLCGzGXFeNAiaQNyZY6v1yoIJQl4mi1wn0brFalJSnYTw8vg1zBzQLEn6uHh5McTwFzSRV0ouhgukVCbS3ZJLOElsLgXON7f2MMG5jCA53jAeQ6zzyWlspUSICGsYEIRYiHoOFqgSJl2nes162LPkROXKcki9+GW+1DUS3Ak7ZmHEPWi9LDmRAEHNVmDQdbgPGYNxlmDTdYghiaMJU5NlmCQJRhmCcZZgk2WIIw8uPqswDZD6MkKBLGE6Mqqfo9CWtCVMvSnA5qy1KEyXVD0kHXN/lTeDK1GCOf/U4iHy8tJAE1xqjKBmqzCwBEMBWPBSrCZ2zYLcMgKHLMEF8cqSH024JSVaTlIWYAgPdmEUyahqVCmUpKHl5RXX5aW57pNO3S4Y92xxbFz1jHjf3cdycnvX1i39P2Cn/1colhC6nioLhQb+VmSGB4pFuJav1ovxY923b7QxXTc5X8zxH11XO44bgKD9QG4KRvCHlzuMWr5GZLDhbnyhbjx+oz7nGSfXO4aJK8IJjwbf/wRDDNczRaFfbEpPvzErgJunnP5ei7M6Q0cMcmXHxE8V2vdz8wyI8Ef9eHHK/SrzQsWUsMWEQDMi6VZVtoYxs2djNG0mHh4vZZw27wwuqHJOGsSIr6etZf0I10Pc5x1dIIqHV5p3mBjZYMY8gWCEknzP6BleWP248PQdirr3Dr5D80bm++1r6tL6FY7UL+NwwwH0A7YArgpvIneOzhMih72jieHYkhtOXQXxdrUWNKyxDRa1dkFacraVWvlUd7UqlbLpGcyU0BG41hO8GRl0h9vmXptrNlxMS9SnARJitz0oexWWLupVuOlYxZFb8xS8idzmqMc4TAH2cMOtrONrWxhLWv4Y8raJk4ktTgh4bhNPCmzA+S5jkDcRWb2RX5ZMvw6ZKXHPMMFLvCAU5yiNlfIYR5xjQec5R3ucUZ9wWvneK8oH/s/5A33OMVlvvKcAi5yg53qJPfZRNXf5hMD5VEkPDjeT/zmGwc4ww0e8I6/dJ7rvOY9v9Qf/Gcb61IJt1mfrevc5TmO/RzmJJd4zke+UcCw2qmTuquDnOQc1+Av+w3/aBOB2qmOc5HbPOaDOU2mnf2ZXL1y9MjhQwcP7N+3d8+3r18+f/r44f27t29ev3r54vmzp08eP3o4HPR73U6TDvb3dne2JW5tbqyvrSwvLS7Mz83OTE9N3r6WmXza6zAleYIn+mcqr8Lks208cbbvtYtvg9XWP1N5DDmCXYl2bjWG2pStmKqFhZEAXULTy7vVGGpTtiKVVy6hDWZ7x7k1nlvZjhTyuq54ZuXn1nPkXLuPlrIh0G3rEQPn2SP3sNrPNKoqGRfCBIazWiwUkfUIMaG6Oyqj7ccKSyeMeceWY18qXxJJja6niaAkdS3amwK3UZvJfBuzsMWtclbajiilgUxXvqAFl73WWqrkj6drSvC6RIgX7izHXIaaZZNftxrZec6oKFsSaf+/HOb5Zlv5omktVX1spIg+NrYd2xjnfR+Pv1jptjQupaaPjcS2pJxFuDT48MjlXaymerrqSkwU87XK7atxGSbnrQstKJIGNYdQpihid6ZeGp3QQ0sXXmh1pMdiCqbILtpX3BISXXHCIWmFS0iqF5qUfKNnjttT9vToOZ12pCRUx8ovv4BvCpI071NVmi4J9+m21bKkL2pfmDRqvjAhHvpmkKSD0n3GF00TOxX/jAzybscmhE+e2I6/fdJ0yU3LjMh4OrbyofCgY8zpPCsRLKFg0CUx1cdIUwhaIGsRzymZqJiySF15w1o1Re6bqpRs7okdAUvHZe5EI7k8w+DMmS/VVR4RmenyZKo9cBiBkRlo0t2khPnkEBG61Jljw+s2mE3khxoOsygjukk1FaXjU10y98fh+ePIjc2q2RWPrDCQr+MLHTjQyFrecYcIdjkOzVEalLoQbqD74+ZjaLVWRhDzFAoNurrycytFltzyTqShO1I+0U7FHguabpPvU1vj21z+dL+uBTt7oOxs003Gt0EaHkvlOVDu4IZ6kBXoQmCMYVe2t0+PZ307Zn+Re7wWi4zmOeo2ptQVo2a6+v0FdeV1zKuYP26LJJ/yCs8t3QFYWk/NJ+4cwVpMe55xGD9jgFICnWe7wgc3LLmXQw8sV7maHrS21WipJzPEx7CVmFiDbdFKiAjlhpxZnyuG6IvJo2S34peu0smrngQj98zEgAnMbGy0WDfvLeKqnRq85il7l/wHfI1b0qldFcTHyRReC81WROPN7lAQJ7N4LVDsmLJADyZTNjbRrzMBl0dim6PnwPQh4KAypBvKMeDtXooFxUiAfcrsc9A+ZdpLMws2WXVJFmPprUocn6yoDLFcnP1XH1TaS7vCviiyQqd4Uo4d6GYABxQwxfvKAhyD1k3QXiIQQ/H0rZhY7gZJuwhGXjVBwGThCTLNAKMsfpNwkXaBnR7jkamS4vx16IJF3OM/FQPI9fiezwesdgunchGQtzdiEKY8n6Bxbkk+wgqg23K1xRCQRhX2qQlylx/DuBXKU82ugMF/JzRkhmF/gtivyFUz7SGy3guQ6VLA/oG3wP63qnimLIIjyE1HwtoVZU/YSpAHqzie0ul2Hj9apI2J06WbLOVUFrUoJh0ydelOkEWm9naAQLq0iuqh2GaAfiv0mOCzRl9J71GjXaZLCYkHweMjE92uPOTJj9JmGWGsTXLl4CdrKqdIRXH0ouhaTHzI2JiuaiGoiuorxlWDxIVcumI23f+UMha5TIsLaDKcDKR0SXP1VU1pjXMK5gIS8psVKa05dAldVXcI1Ca3ZZpo22r7tpdfW6zynTILN0/Jt4EdbSfCgWAX5FJvNKrOWAYwyP7ZZnGbobuzwEgEUU1l14u5IKCaAq6msr1FvkgBpuqPkY0vMegAo40oR97s8BfELsSdp+X4JQUs9bEXQkyNspi0aMbjbSlyUBs9uKp6oBhPxpPzTd3jUEfH69GjtUgNWrOA6WipT8yC881jPw4tBA+CNx1xM5E+WDRYogfALd2o9aOjzoyVf6aOqTpjI+jMetbttq0Z5amu1bmnhHsCcS1ETwdgcAMCdtmneBmA7u2WmQKO9TUdBI/HLIdrD9HTPNinX+d1qD1oDynVgyEmZlUTkQkmUYDosoihx1RJhMQw45+EAuanE1eXRBg3Ia0i3r5CMyUWX6JNpjODrdCEEjzJa8IMcoWUKHFr2uChYzA/ozw03KAu5+f2oJlyv7wEzZUuHZIN5mPbD370FsRa91LyUcUxO/o8sAyv+8ybJjJjC4J1BtIEa80DlEhLIWIehWXDaxd4XqJ29Pu8Abnzn/YGv5SwKwUfwzJMOacP9e7R20HwTiCTdcYuL2fJTYdYt6bnoCX681nEEsD9/BLzFfVqw5zAvAN3wstaej6x7D2tfO/nEh0maDdkkYRefDCCiTB9hje4eLudo8OU7smblsjDaN/symvhHKtvVfI8W+lWvvXh8q5iFUpAp8N+WQF0tqr/3vo2ZUg3ebXymgUp7wY4a3ktwDkcVSuhmRRjQlCMAcK3fZpr/hQEt3Rgv2MVWn7/1dzW781R9dup+z0xt4oSqRWoqsRVOWI95K3gtBwz5AZBTu+Vn+YdJ8Wu3rrdcsuteu/k39AbqECAFsELkrttzuOiabPlCCUW+8K5ijy8b5NsPEvfCU8g89j+sStxJYT55ocTs05MsBy9KrEUUPUioGW+Ttay48LClZieSKJAHrUwg5ZzFbn3Bn8OFjPC1OSTWbbzRpio8VCmn3qTo9HIRQ7ESieU+URrJnzHJGXemoSscVoFCkYcrpg8mSmBIci1hEDOk0xmARcEk3zOA0iFPFyorQnAZ4EATOuvVWUZYowJZln+auR5I+F4Osujo86rr0E4YE0U3R9lY7S8AUeKSNneGTQazkoc5tVwMBpiignWRZSmlBo0Gu4svcUNbkqJsAcnA5qGXcQ+0N6B9qLlp/V65alrQfys7bT7WdvpceR9cXRyBk7ap6fuaNu77Ez27r8qVtd/cZwE4u1fnk+v/RcUZQzf2B+JK238FUUVwbt/gpDZ/MfL8tx14EGL1W6vXXGljc+iiOCJs8ORa9Hy/Se8/WG2X9Qjp+7tD25vEQQBwbvfYtWcPM+P6re/BOZnNv/mIN/+5GkPT5oDze70PyF4D2EYodgcs8hh9It2tJ/pPC++jXKbGa8mxEAEQRB+0EmWURW4nAz3k7Dl/xWIoBt/+hGh+UxnmqH/xK/l/0fIn7L3k/M+5kjz1zuxGEr0P+1F84leP9NYC+wBqG6yKr8gBNAGM+6Lvl12sI8idhoLcCN7wI3m3w0Auj1fDOJqoEETiBdGjPwA4bclsvkBqEIQeRQIQGnhPsGk2h9gRJ5wv3FGP3IWShEMJBImgEF20pXDYGMq5rO04KgGIxxUl1VHJpWvDfwPB16foNBi+khtEDTnFPx4xyRlODrJDkFWR0yF/V4eyHf3YtSqzGbMTc4LKHd+XmZjkv0gQlN5R7p+Pk2/ZhHEQmfQ72G9zAR9bFHFZVgptGhPOM7KuScTaZmIMcvpeH4R9xqMvLdaZ88m5kiCg5HQRC5wY+owsvo7VBhdH+nUi5ynHRPhXt5H0rAMGswZ8e1KCYqFr0S9OhmKXj3ER5qgrMABUUaCTFXj0yRMVAtouMGSlZlnCNPq90TMAPplZhuVYQbz/niwoF52rQp931IrdY58ADtaC6vcZ/wgKSudY4PU5MA7kAzlnF8BHVRHywHNrHPaulmacfO5z8gtVKOXJeF9h3XZhJvP8ujgNqjP8jKT9w8Sbo/ehyredSqfdAIi5pr09yuq+rs8xEOtns99spzNcjR5xvrxROtzvP3R+QLN6ccWbT/T/NDufPXert5mO+h3KyJeLjRoMnyO1MBcR2bsLCtPIRMF888b5EjkkOPcPNg9BBfwiGF3Pyiz0poXPxf1KOjU5S9Ov83rIH5Q1R/SbNoDjJr3LBuTYdIf4uNdp1mF6lIxkJbw59BlpCQ4MMA71mUygabjsL7d5R4HN4WF4IBKsmbFaU9THa2Txbc0P505bI4CHQdtANfwkOY9tAFrA/e3MCWP0vp7WYlaFgQ9lTHBT28PhwKsp9BK1Ij+CCBeUwHEa0zwWvS3g6UxjZGHrwG9q4guZYnHrGMN7OjAC9AaV/I12UOVAkC8kSpkj3trV2W1KWBgfxwScOIqW0o8FBwaUOcnAYBeu5KrzR0rFQHijVQxf9xT00mvywKjp9PwsAOX7UHw9/U/VkIRpgj1/YKa/RF3ScP6YLnEVTFvsIPa+X5T3aMmShRO9iYmTvZaWk7wnzAe7NM9LQB7TAvAcuvmZv8vXJ+zWxf6CKdGYZKnQ41oY/7vwv0+u3mhi3BqECa729eI1ql9RkuhAZCN6DeHaAKQbWSWU8aWQkNgOzarJJ1gAqPYSa+gNFmvrx/Nlx+3hXUS1Aujg/awI2voeGgSoo1AOZ2nr9P7c6162PS0AVvkKRgq9hr/E3CVhk+1zZ38zQXRmR2AGYf02mLSVSeq3qqD7UWANcNjUF7Sa9MGziiUKE6OeFW6ORJvItGiqiobV9Z3AlStHIjyvTaS0Cx5qaPzNB6rHYg1tAMlsvlJmqsyTVsBG+stRmCpqhwMqgC6OOZpd8XRia4Ne+7YdqBno7Zo/4WvwEY5Xy3j2+1rpjTHcfYVq06L2RW4d0IsK1tD72YQxylsww9q/Hm6RLq2L/7HZnZ6n3SCFg85PE4ZvpDHwFeQQZ2QdCY77f0ZA3rRjmYBAmomMZpmCdz9ggBcgMpEYnGVd07CKC7PPlpYfJYhra3mLKPtK1Ltk+Cf1W/t5nmu1w7J22v6k13bx5UYiVoOCA6pFocToSurXYiovK26vqxdqID92ZEWEH5aTw1lvSb1Ra7WTUvdpZz+w8Pim8fKT1bKSUVb1MND1oIHOi7Rt86Hl3pMW1LK61dAtoj63ZsGMz1+89+6OXqW075RC00PdifAJjfOckt2vjq7HnB1YUSzWmqypr9ZlJJZDP94MSiGZ7Q6PlrV2jNFTTuBwa4BPdkSe8psj4dqoiVH2uMKrE6GH57aj7yZ3Z6/cXdbzv/azkserXoaRggDgqlK+h1gAUa6AyOEASG7Efs4+270tfnAQDz23RqMEAaEHKzqfQzcVX7cQ5wY3U87c2/XjbOr9yFjcK0VMdc+3IScWbvILNl8bsi+xo+4cCYaEbEabmbx6lYJIhNDHrFik02JWTYHI0+m0j+CfMqpvMx+/wQp1gCNMCDMMwghQDCZNWAQQoAgNt6twUick50tnIQCFNieLbGP8G0szJ3tu/jc2Mu7AXgAGOpO/45NI9/AH6NAgmlA4k/4tHapSpj+Q7yTJ0NW12t/9ZFOU53C9N2lHuw69y803/rhg0t68CGeMJavuNE7LW+YOi0f3UsqbrvH8xU2107L66dPy0f2kwq6z6Qs0HwgN5sKAFlUt1zQfFuQCVoI5GXTACCb5poHWiD2UK2PFp9EIiqayUKlJnJ8VI81Wvvncfq/u/xqpju5899giBAvcFeeK8sPFzouY/PVUKsQ1B3wptQ1loCNZPMx0fE4t69jDVxS55H2FWkICeV9jilXDRg/0wrLmK+mGmguCXTtWihuOXMGv1qqzocVTGxYAsHdJRaOcUHZS0SYRBhfv912JZGfSmtOhoq6Z3Lr1rykc8dUS/RyD4wLCgZICcYBlygI0tnScB2DIIFSCgnu3jbfqK7oBfXG7tRFvGV447+l5WH3QLNRQSvMIrl5ZJCohRG6148kyf666JAcfooiVwEWsUG+PKCYF1KjtnDHR0o98cI6dhUQXCfwkyi5/Sw/YJOWgLZX2+s1/1sm6XR48Gnq6tutxVrMBxGRPKsgkBWPUZgfMmGOL9nMSxvvP83XbxRpiyV6o+J74Pqc3dO4pFlsb/KsZoVisBLptPx/m68nkI10jx3LDevIejMqRwLWdEUgRRSEJ4XEsL7AnguF/iB6v6pj0Z8Q2ZYV3u7exLXgGi3KZnn7gi8isS87rsO0x++SHTqtMD+XDxEGVeKOsoAGr2ZCu1+FIkRIF/n7RBszgM+bYImHH1dFBaPlB1dNtXVXseqRsmeEHUl/Bv+zchirbX1oLroRrHDJ9mgxSmWKUG+5EcG0qzAc95GJEODjVSAV6ZUoQH5QoQXiKzC4GEpN6AulDEU/U5T66RfQHzYNDIcUqTP5WcOhz21xVGNGgpgQJHMTguBS1axmH9sOAkvsTiSJYDDaggHqTTuf53UNN91BHtWhr3u3jsNlxYeZFd3Rj9iK2AfxFlFe8ZHEYLIEgmVWHNsj0CU3RJTkzRS2Rel37/AmZMthDk8OU/OKjf1klQdHx13l3WlYGWQ7uQZD32vfzL8YfF8i1MWba2/PHdNJY44dLT87N2XrlWJhNomcI7A/85gv0F5hg6uhtJzB3Lih4DPlpJ/BCPVh/cBIKCVlIb9wOOq5LY5qAJKASUGyKDkIKlXNarZRdeBZke5UshQmRNswNmbbABTQKlGAO36bq4SR70DPVFusuMkrPgmZJ3Yc9ho9pHwnEiPKFxFbAksLUjHFkWIsq4iWcDmYhMnEJBxutMTInIIBBdMqUbDSxftH0/9/2/sL3ixN5S+C+e9842ZVJacAUECnRAGWjJiVO1IM0VdeIeGuo2exLYNd7hUl9x/o/GR31OwuYjsEkqS+eDEAmq269DrQ07bO+dY0Yb2XXAFO48f2xy1uQrZ9ACrwQFhAjaPVbiwcRzGQfOVU0B+gHXONCn6ttzwBnCWOHI4b3UV8HIkS4UsQ2wAg3tgwHfyiZ+M0Wl19H20ar3nBmjPBL3o3TyPV1XeRpomaF7Y4qrWkUSwSYtAiIQSzokPME6woVB6J0OkRCCq3pIzMiX1KUgZOiZyTXarRFOFl+8hCNC15MDdpIPKeO0g0pKlPGgZGQknpM9lZgyEv7fpRnQUFRgtBElXqirCARr9uUpNvSUKwkCyAQZkZDXws805/eIE0F/V317BAeAUGFtrTk/tzkwYjn6om/QxGaA8bBkfCKakzBdnDIS9scVRjToEyAUwWKUL8ylWzmn2sO1CW1I1KEkEgZkED5sR2IY5imNSQMIJWzMow+zVlwmK01/Mg3Eyz+FZG2YHdwafwkhvnGw/kpwnIWaEhlPK82IVgau91ec5ME87LKYjtRgFDcWGOQP3/LOu+Ccuj1uymDjazvBxb88sYvwFZa2XGFoUszCGIxLFvsnRzobxh3swzcP99GwVmm71PwX1mpD6a0FPO6yZMP0WhOIoh56NIGYIuGtumm9NFLV7xCnQCura79VrET/YYZB7SPXRrmb9neFTRgPXk2ib8u8isEuL0iPvkYp/wqCzljgW8/8+hSYCjK0j8S4Ya2H9RkFcUHkMNNoiugIQSSyVbf38OpYK5bFn37iTMTCh+bfPz2nnN3EHbhMI6HVFfjq18y8utLs4/tNwiXMfG+grdxDs9uPt3oG437oKuN76g8JPhXLWLcqrUwEXantsUHdlgZelseJn2qmn0xyc3uzzz/IFRXEKMl3V+LN2IuNOUFrck9UuLSbfCnJbB0XlnoDApCOUqf9t1wlxqemz0rUE1f0wDKeD/itrnSsvLSrt7lbhLdaGHnxXyHiPgGKGh72nJGq0AZiKAYCZsiEW18sj+FY1MJS6dpqu1vXBasDfJFoEeD3v9MbLpkuS09I8uOv2FSUEoV/HbrhfmunpdGSADGq3Rk3vjJNrnisvLSrtrjbhLdaOHn1XyHiPoEKFh4CmIS+SifKDKjf2DUoM6vueUs4/dml/H2BUT0+ry7+jO9fw6J+7o2Fa3X+cJ48LMDatFEjUjbLPh4tgJQukfM0T4LE7JLfo/1rKMyXOaoYqsVNoVBrk71zVGsvzb7ZFZ0LgKvm5w0HE1tDz2munRQAfB/9+DnRAYYDmAxIETAkBuIHHgOqzDAon87nQ7FogM+P2qF9V0l7eq58BzdAHihc2Q55hbcDsHdvaheYA5QM/Lcxz8f8NNym2ccpYoy7MdZdD2GXZP/CxHMJUa6/wmIKWsRNsn1ReoMi6U31DGkSg4vXB8xvB5655/vXJO2s6tu0i0Kss0rGQDfNo3ZN1Fnp6e5BgWjjKZNN2lIe29ifOUdUlCJQUFWSmDZOvyOO2Nbxi2+3vRZhozd9kN7x4fs9bVQsnwjkUoQLQhE0J7THlVvSYKRaEQk0Q6JVmyHRMIY4eHoaFGh1LQsEl1W1HtZpmkSZ63FKU6QeBUDNe1zGH+dCYnXfE6jB/gG5Meu/MXJERJalpaqeQF4bDgAiTIGkOq0lJJsmBbetT3jLiLFiNrZciikkwkUnmb3t2VfLCveJ+3XpZEOSWlJcnMqG6OhxB9g+ToeO/WXdSWokmclVpJTmX2tQYJ0pCSfmYviFJNdJxzQdInIIa7ZMoZP4o9PBpYER+XbKniDMVKNJatmRRCfTjW9FStWFToRZLEiOKCfMeToC6GIA8RJ18VNqte53QyTGuz01QdN+ON+7seShHZpKntk0QZNsrO1zVdPmdRJyIQd+pU7XWNIygflWsSyions6SItU007S3WLQ4eVXUuG06bwpDINJokkDJsQjPUPGXFJLHOIrN4AIihUoQceUlBQTYxczHfdW9EFuOvKVZY50bWGQFuzH3pHPX+jmWzMjNRED1sHXFG6jdXGpwnO8dyoQRHYgIx3FPVvpHx0SxxyU9j8Etx1JVnyNwArQJMjclIxD4EKcIW6J8mnmY+NHulELiD+1x7awmNFm5oZevq6lRUljMBRdosAV9DZnLvrazA3SVYMyJvKdVhoar1BULMlEOgrFCKznK0LR5TKJ/IbOJ+yyM9T1aE1M6djKfktMmsSEzSJjKzyUHpYrhAGmVYnuaoGA0I2v4KWCe8YiEM5ru1pwiUDSajK/a1dOZLxvE7StIh0l5Ey0qULqJfXkzl5ign8y1XwrTS5CerfCbwMGaZ8Eqzl1HrXqCkwGUTplfDqCrf5oWh006xjjFf1+fRLgWFlnv47YI7Fi+m9/37qnnBB7tzI7w/lVcHNoqIa7HuYqoJvI5T32e3BHwHmPcxJox3cnFxzJJoG0dHrvAXQ2q5RFv4FbXu3eETVgUZaAvj6Polv0PPrt7uP18duamG/wot7vmk5cWDKniY8/NSXXxF/l2JvrlTLvc/wkaiiY58SeE38j//Rb4o+eaQnt1lsYg90S8gFhGjl7hCb1DPW9AffcAp6nCKmpiiP/9P3BVsT4S5ozlIFgyNmrEsuyBThJtmGGuSMKevO2jPfpjT6Mj7uCnXsWxycVOvOGUkys29m97GmnTjpin/LulvyPArPHIWYyOgin+AreeR5BmcYB8meRZT3ESOrlGs72KGx3GQ7DjKWfTJjmv2O3o8gUO8APzzNY8pukOfreijAyT6Eg6wDCnyHWw6E7maoOV/MM/Eue+gVL+HXn+FlU64gBZByHuyB9CLLLPBh9AsfB8a20IOzv5XY2QbPOwA8K/Q7DflBotD5iXSok1H+MP/7fgP4NtVfoPLCaDiejkRMNhfTgIJ28vJgEHnMjZYSFwvEENHdLkUJnAEWTFzhpaPLzC8IjneIFO+cbH45RENCwOTKRcIYzy08hhF/5hinhz4lIAJFbRomROg4aMj+A5hAYXoBI0E+VCDG4QfJCxMiONCcPnjAY0xEyyyqMJI4t9I8Ft6k4fhl/ezC16pSsH7fPxccsmQKg/5kFLDukI3rhjLSrj9dmnSKDKYaCi+oQRjV7DZL67pZKYPkO/VJyhkmjH7WLXZZvyQoI3gIcYKgoGLpjNzQpKxTXClHZrfTHRj/hL+n4KYBJD934V06b8iHN7PX9fn0Wx2Zn0wq91Z671Z7A9aLlIstma6fWiyuWi8MaOlCdYJ87XxV3dNVwmTlXFWA41WWYZzY06NMU3ozYw2MX9j8zuOaY0f+h6ar+GXWx+Zj9GPWx2Yt7557ZmXbkKxa566aeU75qFt7lt1ZVoDpRt3pRrmuhFzE01z2fxyY3VzXuspUou54Zo5qd10XOspUDXD0AzCSP2K6VUidXWgU/7nOssHWiVEs4io736OP7XdXJVFBvsyUslDb4dXL42d7jearQXWGxKetSVmeYG5MItlc0XMtKPbIRtxxlL6YOCQDqs4klOMD0LrAf1ljPpU7F4V7tVioWbY96FWwPeRZtj3wVbA9/5AN/DbeYcH7uGChy7aOzboSwcbdUQ764iNmcwytZ0cS2tZLsYygA2Ag5aHge+Oq4ax4TFoz3A2mIKibR1wFS7wT2p0TBBLgIkCUc4CsRGTWKK0v9DjP/7KBa3+s7pXfNm/OL7KzIm3q+wfnrxfJVo+X3et4ff2875QZLji3/z+U4Qiw4cmZHS4a0bfW1mBBCCSFUhZUSEBAIiIZAUSgAgAgIgBAwYMAqikbA+gsIhTyTj3MqQvJzkMaerllIYA) format('woff2');}
+
+        * {
+            text-rendering: geometricprecision !important;
+        }
+        ]]><![CDATA[
+
+
+
+
+
+
+]]><![CDATA[
+
+
+
+]]><![CDATA[
+
+]]><![CDATA[
+
+
+
+
+
+
+
+]]><![CDATA[
+
+]]><![CDATA[
+
+]]><![CDATA[
+
+
+
+]]></style></defs><rect id="svg-board-background-color" width="100%" height="100%" fill="#f2f2f2"></rect><g data-widget-id="3458764694180966244"><image href="data:image/svg+xml;utf8,%3Csvg%0A%09width%3D%222020%22%0A%09height%3D%222200%22%0A%09shape-border-width%3D%22shape-background%22%0A%09style%3D%22width%3A2020px%3B%20height%3A%202200px%3B%22%0A%09class%3D%22shape-background%22%0A%09preserveAspectRatio%3D%22none%22%0A%09version%3D%221.1%22%0A%09xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%3E%0A%09%3CclipPath%20id%3D%2212642003941%22%3E%0A%09%09%3Crect%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%222020%22%0A%09%09%09height%3D%222200%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2FclipPath%3E%0A%09%3Cg%20id%3D%22Page-1%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%0A%09%09%3Crect%0A%09%09%09class%3D%22shape-element%20shape-element-rect%22%0A%09%09%09stroke%3D%22%23000000%22%0A%09%09%09stroke-width%3D%220%22%0A%09%09%09stroke-dasharray%3D%22%22%0A%09%09%09stroke-opacity%3D%22%22%0A%09%09%09fill%3D%22%23ffffff%22%0A%09%09%09fill-opacity%3D%22%22%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%222020%22%0A%09%09%09height%3D%222200%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%09clip-path%3D%22url(%2312642003941)%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A" width="2020px" height="2200px" data-frame="true" preserveAspectRatio="none" data-frame-id="3458764694180966244" transform="translate(0, 0) scale(1) rotate(0, 1010, 1100)" /></g><g data-widget-id="3458764694180966268"><g width="197.83px" height="17px"  transform="translate(420.14, 58.14) scale(6.571428571428571) rotate(0, 98.915, 8.5)"><svg
+	width="197.83"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:197.83px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="276817170965">
+		<rect
+			x="0"
+			y="0"
+			width="197.83"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="197.83"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#276817170965)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1300.0257142857142px" height="111.71428571428571px"  transform="translate(420.14, 58.14) rotate(0, 650.0128571428571, 55.857142857142854)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="92" width="673.19921875" textLength="673.19921875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="92" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Context Window</text></g></g></g><g data-widget-id="3458764694180966270"><g width="535.29px" height="17px"  transform="translate(420.37, 182.96) scale(2.4285714285714284) rotate(0, 267.645, 8.5)"><svg
+	width="535.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:535.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="516864934769">
+		<rect
+			x="0"
+			y="0"
+			width="535.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="535.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#516864934769)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1299.9899999999998px" height="41.285714285714285px"  transform="translate(420.37, 182.96) rotate(0, 649.9949999999999, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="792.2597656249999" textLength="792.2597656249999" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#595959" direction="ltr" font-weight="bold">All tokens the LLM can reference in one API request</text></g></g></g><g data-widget-id="3458764694180966271"><g width="242px" height="4px"  transform="translate(249, 399) scale(1) rotate(90, 121, 2)"><path d="M 0 2 L 242 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" stroke-dasharray="12,6" /></g></g><g data-widget-id="3458764694180966272"><g width="35px" height="4px"  transform="translate(370, 278) scale(1) rotate(0, 17.5, 2)"><path d="M 0 2 L 35 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966273"><g width="35px" height="4px"  transform="translate(370, 520) scale(1) rotate(0, 17.5, 2)"><path d="M 0 2 L 35 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966274"><g width="131.76px" height="17px"  transform="translate(30.5, 379.86) scale(2.4285714285714284) rotate(0, 65.88, 8.5)"><svg
+	width="131.76"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:131.76px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1113207821856">
+		<rect
+			x="0"
+			y="0"
+			width="131.76"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="131.76"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1113207821856)"
+		></rect>
+	</g>
+</svg>
+</g><g width="319.9885714285714px" height="41.285714285714285px"  transform="translate(30.5, 379.86) rotate(0, 159.9942857142857, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="90.64941406249996" y="34" width="229.35058593749997" textLength="229.35058593749997" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Tools + system</text></g></g></g><g data-widget-id="3458764694180966275"><g width="578px" height="4px"  transform="translate(81, 857) scale(1) rotate(90, 289, 2)"><path d="M 0 2 L 578 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" stroke-dasharray="12,6" /></g></g><g data-widget-id="3458764694180966276"><g width="35px" height="4px"  transform="translate(370, 568) scale(1) rotate(0, 17.5, 2)"><path d="M 0 2 L 35 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966277"><g width="35px" height="4px"  transform="translate(370, 1146) scale(1) rotate(0, 17.5, 2)"><path d="M 0 2 L 35 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966278"><g width="131.76px" height="17px"  transform="translate(30.5, 790.86) scale(2.4285714285714284) rotate(0, 65.88, 8.5)"><svg
+	width="131.76"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:131.76px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="263474048817">
+		<rect
+			x="0"
+			y="0"
+			width="131.76"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="131.76"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#263474048817)"
+		></rect>
+	</g>
+</svg>
+</g><g width="319.9885714285714px" height="41.285714285714285px"  transform="translate(30.5, 790.86) rotate(0, 159.9942857142857, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="118.09179687499996" y="34" width="201.90820312499997" textLength="201.90820312499997" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Session start</text></g></g></g><g data-widget-id="3458764694180966279"><g width="172.31px" height="34px"  transform="translate(30.5, 842.43) scale(1.8571428571428572) rotate(0, 86.155, 17)"><svg
+	width="172.31"
+	height="34"
+	shape-border-width="shape-background"
+	style="width:172.31px; height: 34px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="329945794591">
+		<rect
+			x="0"
+			y="0"
+			width="172.31"
+			height="34"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="172.31"
+			height="34"
+			rx="0"
+			ry="0"
+			clip-path="url(#329945794591)"
+		></rect>
+	</g>
+</svg>
+</g><g width="320.00428571428574px" height="63.142857142857146px"  transform="translate(30.5, 842.43) rotate(0, 160.00214285714287, 31.571428571428573)"><g transform="translate(0, 0)"><text xml:space="preserve" x="52.59863281249992" y="26" width="273.837890625" textLength="273.837890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >loaded before your first </text><text xml:space="preserve" x="236.17285156249991" y="57.57142857142857" width="83.8271484375" textLength="83.8271484375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >prompt</text></g></g></g><g data-widget-id="3458764694180966280"><g width="618px" height="4px"  transform="translate(61, 1503) scale(1) rotate(90, 309, 2)"><path d="M 0 2 L 618 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" stroke-dasharray="12,6" /></g></g><g data-widget-id="3458764694180966281"><g width="35px" height="4px"  transform="translate(370, 1194) scale(1) rotate(0, 17.5, 2)"><path d="M 0 2 L 35 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966284"><g width="35px" height="4px"  transform="translate(370, 1812) scale(1) rotate(0, 17.5, 2)"><path d="M 0 2 L 35 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966285"><g width="131.76px" height="17px"  transform="translate(30.5, 1435.86) scale(2.4285714285714284) rotate(0, 65.88, 8.5)"><svg
+	width="131.76"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:131.76px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1121472703789">
+		<rect
+			x="0"
+			y="0"
+			width="131.76"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="131.76"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1121472703789)"
+		></rect>
+	</g>
+</svg>
+</g><g width="319.9885714285714px" height="41.285714285714285px"  transform="translate(30.5, 1435.86) rotate(0, 159.9942857142857, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="117.26171874999996" y="34" width="202.73828124999997" textLength="202.73828124999997" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Conversation</text></g></g></g><g data-widget-id="3458764694180966286"><g width="172.31px" height="51px"  transform="translate(30.5, 1487.64) scale(1.8571428571428572) rotate(0, 86.155, 25.5)"><svg
+	width="172.31"
+	height="51"
+	shape-border-width="shape-background"
+	style="width:172.31px; height: 51px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="906103719214">
+		<rect
+			x="0"
+			y="0"
+			width="172.31"
+			height="51"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="172.31"
+			height="51"
+			rx="0"
+			ry="0"
+			clip-path="url(#906103719214)"
+		></rect>
+	</g>
+</svg>
+</g><g width="320.00428571428574px" height="94.71428571428572px"  transform="translate(30.5, 1487.64) rotate(0, 160.00214285714287, 47.35714285714286)"><g transform="translate(0, 0)"><text xml:space="preserve" x="37.04687499999992" y="26" width="289.3896484375" textLength="289.3896484375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >rows repeat in any order; </text><text xml:space="preserve" x="22.52343749999992" y="57.57142857142857" width="303.9130859375" textLength="303.9130859375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >replaced by a summary at </text><text xml:space="preserve" x="182.45898437499991" y="89.14285714285714" width="137.541015625" textLength="137.541015625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >compaction</text></g></g></g><g data-widget-id="3458764694180966287"><g width="130px" height="4px"  transform="translate(305, 1925) scale(1) rotate(90, 65, 2)"><path d="M 0 2 L 130 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" stroke-dasharray="12,6" /></g></g><g data-widget-id="3458764694180966288"><g width="35px" height="4px"  transform="translate(370, 1860) scale(1) rotate(0, 17.5, 2)"><path d="M 0 2 L 35 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966289"><g width="35px" height="4px"  transform="translate(370, 1990) scale(1) rotate(0, 17.5, 2)"><path d="M 0 2 L 35 2" fill="none" stroke="#595959" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966290"><g width="131.76px" height="17px"  transform="translate(30.5, 1906.36) scale(2.4285714285714284) rotate(0, 65.88, 8.5)"><svg
+	width="131.76"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:131.76px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1578230485718">
+		<rect
+			x="0"
+			y="0"
+			width="131.76"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="131.76"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1578230485718)"
+		></rect>
+	</g>
+</svg>
+</g><g width="319.9885714285714px" height="41.285714285714285px"  transform="translate(30.5, 1906.36) rotate(0, 159.9942857142857, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="93.12304687499996" y="34" width="226.87695312499997" textLength="226.87695312499997" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Unused tokens</text></g></g></g><g data-widget-id="3458764694180966307"><g width="1520px" height="90px"  transform="translate(420, 300) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1444021441959">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1444021441959)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 300) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966308"><g width="1520px" height="90px"  transform="translate(420, 412) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1242435992875">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1242435992875)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 412) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966309"><g width="1520px" height="90px"  transform="translate(420, 590) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1106175246822">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1106175246822)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 590) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966310"><g width="1520px" height="90px"  transform="translate(420, 702) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1103480858714">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1103480858714)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 702) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966311"><g width="1520px" height="90px"  transform="translate(420, 814) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1106887251963">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1106887251963)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 814) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966312"><g width="1520px" height="90px"  transform="translate(420, 926) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1561453149080">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1561453149080)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 926) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966313"><g width="1520px" height="90px"  transform="translate(420, 1038) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="134889866753">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#134889866753)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 1038) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966314"><g width="1520px" height="90px"  transform="translate(420, 1216) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="158766354399">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#158766354399)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 1216) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966315"><g width="1520px" height="90px"  transform="translate(420, 1328) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="969267715152">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#969267715152)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 1328) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966316"><g width="1520px" height="90px"  transform="translate(420, 1440) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1326825720862">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1326825720862)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 1440) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966317"><g width="1520px" height="130px"  transform="translate(420, 1552) scale(1) rotate(0, 760, 65)"><svg
+	width="1520"
+	height="130"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 130px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="797700712099">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="130"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="130"
+			rx="12"
+			ry="12"
+			clip-path="url(#797700712099)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="130px"  transform="translate(420, 1552) rotate(0, 760, 65)"><g transform="translate(6.5, 6.5)"></g></g></g><g data-widget-id="3458764694180966318"><g width="1520px" height="90px"  transform="translate(420, 1704) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1463160344252">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="8"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1463160344252)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 1704) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966319"><g width="1520px" height="90px"  transform="translate(420, 1882) scale(1) rotate(0, 760, 45)"><svg
+	width="1520"
+	height="90"
+	shape-border-width="shape-background"
+	style="width:1520px; height: 90px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1457321480930">
+		<rect
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#595959"
+			stroke-width="8"
+			stroke-dasharray="16 16"
+			stroke-opacity="1"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="1520"
+			height="90"
+			rx="12"
+			ry="12"
+			clip-path="url(#1457321480930)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1520px" height="90px"  transform="translate(420, 1882) rotate(0, 760, 45)"><g transform="translate(4.5, 4.5)"></g></g></g><g data-widget-id="3458764694180966320"><g width="90px" height="4px"  transform="translate(810, 343) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966321"><g width="90px" height="4px"  transform="translate(810, 455) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966322"><g width="90px" height="4px"  transform="translate(810, 633) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966323"><g width="90px" height="4px"  transform="translate(810, 745) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966324"><g width="90px" height="4px"  transform="translate(810, 857) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966326"><g width="90px" height="4px"  transform="translate(810, 969) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966327"><g width="90px" height="4px"  transform="translate(810, 1081) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966351"><g width="90px" height="4px"  transform="translate(810, 1259) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966352"><g width="90px" height="4px"  transform="translate(810, 1371) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966353"><g width="90px" height="4px"  transform="translate(810, 1483) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966354"><g width="130px" height="4px"  transform="translate(790, 1615) scale(1) rotate(90, 65, 2)"><path d="M 0 2 L 130 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966355"><g width="90px" height="4px"  transform="translate(810, 1747) scale(1) rotate(90, 45, 2)"><path d="M 0 2 L 90 2" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-opacity="1" /></g></g><g data-widget-id="3458764694180966356"><g width="36px" height="36px"  transform="translate(450, 327) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="706426385369">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#8f7fee"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#8f7fee"
+			fill-opacity="1"
+			clip-path="url(#706426385369)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 327) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966357"><g width="36px" height="36px"  transform="translate(450, 439) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="460061034630">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#2dc75c"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#2dc75c"
+			fill-opacity="1"
+			clip-path="url(#460061034630)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 439) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966358"><g width="36px" height="36px"  transform="translate(450, 617) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="508763120249">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#fe9f4d"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fe9f4d"
+			fill-opacity="1"
+			clip-path="url(#508763120249)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 617) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966359"><g width="36px" height="36px"  transform="translate(450, 729) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1782816446411">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#fe9f4d"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fe9f4d"
+			fill-opacity="1"
+			clip-path="url(#1782816446411)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 729) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966360"><g width="36px" height="36px"  transform="translate(450, 841) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="901214039938">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#fe9f4d"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fe9f4d"
+			fill-opacity="1"
+			clip-path="url(#901214039938)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 841) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966361"><g width="36px" height="36px"  transform="translate(450, 953) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1386241769960">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#fe9f4d"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fe9f4d"
+			fill-opacity="1"
+			clip-path="url(#1386241769960)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 953) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966362"><g width="36px" height="36px"  transform="translate(450, 1065) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="540209106994">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#fe9f4d"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fe9f4d"
+			fill-opacity="1"
+			clip-path="url(#540209106994)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 1065) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966363"><g width="36px" height="36px"  transform="translate(450, 1243) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="861062873077">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#659df2"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#659df2"
+			fill-opacity="1"
+			clip-path="url(#861062873077)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 1243) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966364"><g width="36px" height="36px"  transform="translate(450, 1355) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="486499344384">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#ffdc4a"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffdc4a"
+			fill-opacity="1"
+			clip-path="url(#486499344384)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 1355) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966365"><g width="36px" height="36px"  transform="translate(450, 1467) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1437580251121">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#8f7fee"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#8f7fee"
+			fill-opacity="1"
+			clip-path="url(#1437580251121)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 1467) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966366"><g width="36px" height="36px"  transform="translate(450, 1599) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1267727205341">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#fe9f4d"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fe9f4d"
+			fill-opacity="1"
+			clip-path="url(#1267727205341)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 1599) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966367"><g width="36px" height="36px"  transform="translate(450, 1731) scale(1) rotate(0, 18, 18)"><svg
+	width="36"
+	height="36"
+	style="width:36px; height: 36px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1587113360567">
+		<ellipse cx="18" cy="18" rx="18" ry="18"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="18"
+			cy="18"
+			rx="18"
+			ry="18"
+			stroke="#fe9f4d"
+			stroke-width="20"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fe9f4d"
+			fill-opacity="1"
+			clip-path="url(#1587113360567)"
+		/>
+	</g>
+</svg>
+</g><g width="36px" height="36px"  transform="translate(450, 1731) rotate(0, 18, 18)"><g transform="translate(5.272077938642143, 5.272077938642143)"></g></g></g><g data-widget-id="3458764694180966368"><g width="142.06px" height="17px"  transform="translate(509.57, 327.16) scale(2.4285714285714284) rotate(0, 71.03, 8.5)"><svg
+	width="142.06"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:142.06px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="844269654174">
+		<rect
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#844269654174)"
+		></rect>
+	</g>
+</svg>
+</g><g width="345.0028571428571px" height="41.285714285714285px"  transform="translate(509.57, 327.16) rotate(0, 172.50142857142856, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="236.04101562499997" textLength="236.04101562499997" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Tool definitions</text></g></g></g><g data-widget-id="3458764694180966369"><g width="142.06px" height="17px"  transform="translate(509.7, 436.59) scale(2.4285714285714284) rotate(0, 71.03, 8.5)"><svg
+	width="142.06"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:142.06px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1407044707889">
+		<rect
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1407044707889)"
+		></rect>
+	</g>
+</svg>
+</g><g width="345.0028571428571px" height="41.285714285714285px"  transform="translate(509.7, 436.59) rotate(0, 172.50142857142856, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="233.45117187499997" textLength="233.45117187499997" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">System prompt</text></g></g></g><g data-widget-id="3458764694180966370"><g width="150.29px" height="17px"  transform="translate(509.43, 617.16) scale(2.4285714285714284) rotate(0, 75.145, 8.5)"><svg
+	width="150.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:150.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="770116223912">
+		<rect
+			x="0"
+			y="0"
+			width="150.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="150.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#770116223912)"
+		></rect>
+	</g>
+</svg>
+</g><g width="364.98999999999995px" height="41.285714285714285px"  transform="translate(509.43, 617.16) rotate(0, 182.49499999999998, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="278.70703125" textLength="278.70703125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">CLAUDE.md, rules</text></g></g></g><g data-widget-id="3458764694180966396"><g width="142.06px" height="17px"  transform="translate(509.06, 729.16) scale(2.4285714285714284) rotate(0, 71.03, 8.5)"><svg
+	width="142.06"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:142.06px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="775924251755">
+		<rect
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#775924251755)"
+		></rect>
+	</g>
+</svg>
+</g><g width="345.0028571428571px" height="41.285714285714285px"  transform="translate(509.06, 729.16) rotate(0, 172.50142857142856, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="206.63964843749997" textLength="206.63964843749997" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Auto memory</text></g></g></g><g data-widget-id="3458764694180966397"><g width="142.06px" height="17px"  transform="translate(509.18, 841.16) scale(2.4285714285714284) rotate(0, 71.03, 8.5)"><svg
+	width="142.06"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:142.06px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1212687433761">
+		<rect
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1212687433761)"
+		></rect>
+	</g>
+</svg>
+</g><g width="345.0028571428571px" height="41.285714285714285px"  transform="translate(509.18, 841.16) rotate(0, 172.50142857142856, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="219.14062499999997" textLength="219.14062499999997" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Env, git, hooks</text></g></g></g><g data-widget-id="3458764694180966398"><g width="142.06px" height="17px"  transform="translate(509.53, 953.16) scale(2.4285714285714284) rotate(0, 71.03, 8.5)"><svg
+	width="142.06"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:142.06px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="588879889885">
+		<rect
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#588879889885)"
+		></rect>
+	</g>
+</svg>
+</g><g width="345.0028571428571px" height="41.285714285714285px"  transform="translate(509.53, 953.16) rotate(0, 172.50142857142856, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="270.4560546875" textLength="270.4560546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">On-​demand index</text></g></g></g><g data-widget-id="3458764694180966399"><g width="150.29px" height="17px"  transform="translate(509.21, 1065.16) scale(2.4285714285714284) rotate(0, 75.145, 8.5)"><svg
+	width="150.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:150.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1073186049876">
+		<rect
+			x="0"
+			y="0"
+			width="150.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="150.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1073186049876)"
+		></rect>
+	</g>
+</svg>
+</g><g width="364.98999999999995px" height="41.285714285714285px"  transform="translate(509.21, 1065.16) rotate(0, 182.49499999999998, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="264.861328125" textLength="264.861328125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">MCP instructions</text></g></g></g><g data-widget-id="3458764694180966400"><g width="142.06px" height="17px"  transform="translate(509.71, 1243.16) scale(2.4285714285714284) rotate(0, 71.03, 8.5)"><svg
+	width="142.06"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:142.06px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="417331289086">
+		<rect
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#417331289086)"
+		></rect>
+	</g>
+</svg>
+</g><g width="345.0028571428571px" height="41.285714285714285px"  transform="translate(509.71, 1243.16) rotate(0, 172.50142857142856, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="70.6396484375" textLength="70.6396484375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">User</text></g></g></g><g data-widget-id="3458764694180966401"><g width="142.06px" height="17px"  transform="translate(509.86, 1355.16) scale(2.4285714285714284) rotate(0, 71.03, 8.5)"><svg
+	width="142.06"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:142.06px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="757923930498">
+		<rect
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#757923930498)"
+		></rect>
+	</g>
+</svg>
+</g><g width="345.0028571428571px" height="41.285714285714285px"  transform="translate(509.86, 1355.16) rotate(0, 172.50142857142856, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="144.5830078125" textLength="144.5830078125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Assistant</text></g></g></g><g data-widget-id="3458764694180966402"><g width="142.06px" height="17px"  transform="translate(509.89, 1467.16) scale(2.4285714285714284) rotate(0, 71.03, 8.5)"><svg
+	width="142.06"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:142.06px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="874468230244">
+		<rect
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="142.06"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#874468230244)"
+		></rect>
+	</g>
+</svg>
+</g><g width="345.0028571428571px" height="41.285714285714285px"  transform="translate(509.89, 1467.16) rotate(0, 172.50142857142856, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="178.466796875" textLength="178.466796875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Tool results</text></g></g></g><g data-widget-id="3458764694180966403"><g width="150.29px" height="17px"  transform="translate(509.64, 1599.16) scale(2.4285714285714284) rotate(0, 75.145, 8.5)"><svg
+	width="150.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:150.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1092450421490">
+		<rect
+			x="0"
+			y="0"
+			width="150.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="150.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1092450421490)"
+		></rect>
+	</g>
+</svg>
+</g><g width="364.98999999999995px" height="41.285714285714285px"  transform="translate(509.64, 1599.16) rotate(0, 182.49499999999998, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="291.158203125" textLength="291.158203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Loaded on demand</text></g></g></g><g data-widget-id="3458764694180966404"><g width="153.18px" height="17px"  transform="translate(510.13, 1731.16) scale(2.4285714285714284) rotate(0, 76.59, 8.5)"><svg
+	width="153.18"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:153.18px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1587328344417">
+		<rect
+			x="0"
+			y="0"
+			width="153.18"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="153.18"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1587328344417)"
+		></rect>
+	</g>
+</svg>
+</g><g width="372.00857142857143px" height="41.285714285714285px"  transform="translate(510.13, 1731.16) rotate(0, 186.00428571428571, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="278.5908203125" textLength="278.5908203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">System reminders</text></g></g></g><g data-widget-id="3458764694180966405"><g width="430.29px" height="17px"  transform="translate(885.89, 327.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1397821124006">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1397821124006)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.89, 327.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="700.984375" textLength="700.984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Names, descriptions, schemas (non-​deferred)</text></g></g></g><g data-widget-id="3458764694180966406"><g width="430.29px" height="17px"  transform="translate(885.25, 439.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1312327780256">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1312327780256)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.25, 439.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="694.14453125" textLength="694.14453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Claude Code&#39;s built-​in instructions to the LLM</text></g></g></g><g data-widget-id="3458764694180966407"><g width="430.29px" height="17px"  transform="translate(885.08, 617.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="957126749076">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#957126749076)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.08, 617.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="763.1406249999999" textLength="763.1406249999999" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">CLAUDE.md + @imports, rules without path scope</text></g></g></g><g data-widget-id="3458764694180966408"><g width="430.29px" height="17px"  transform="translate(885.94, 729.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="982595060837">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#982595060837)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.94, 729.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="595.3154296875" textLength="595.3154296875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">First 200 lines or 25KB of MEMORY.md</text></g></g></g><g data-widget-id="3458764694180966409"><g width="430.29px" height="17px"  transform="translate(885.39, 841.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="545174848291">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#545174848291)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.39, 841.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="688.9482421875" textLength="688.9482421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">cwd, OS, git status, SessionStart hook output</text></g></g></g><g data-widget-id="3458764694180966410"><g width="430.29px" height="17px"  transform="translate(885.91, 953.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="853878258733">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#853878258733)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.91, 953.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="742.9863281249999" textLength="742.9863281249999" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Deferred tool names, subagent/skill descriptions</text></g></g></g><g data-widget-id="3458764694180966411"><g width="430.29px" height="17px"  transform="translate(885.48, 1065.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="887861230968">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#887861230968)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.48, 1065.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="620.96484375" textLength="620.96484375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Instruction text supplied by MCP servers</text></g></g></g><g data-widget-id="3458764694180966412"><g width="430.29px" height="17px"  transform="translate(885.51, 1243.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1339673245362">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1339673245362)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.51, 1243.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="568.0556640625" textLength="568.0556640625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Messages and attachments you send</text></g></g></g><g data-widget-id="3458764694180966414"><g width="430.29px" height="17px"  transform="translate(885.62, 1355.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1641314684259">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1641314684259)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.62, 1355.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="476.28222656249994" textLength="476.28222656249994" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Thinking, text replies, tool calls</text></g></g></g><g data-widget-id="3458764694180966415"><g width="430.29px" height="17px"  transform="translate(885.61, 1467.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1336676162131">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1336676162131)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.61, 1467.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="746.6386718749999" textLength="746.6386718749999" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">File contents, command output, subagent results</text></g></g></g><g data-widget-id="3458764694180966416"><g width="430.29px" height="17px"  transform="translate(885.87, 1575.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="693329326784">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#693329326784)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.87, 1575.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="586.30078125" textLength="586.30078125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Full skill text, deferred tool definitions,</text></g></g></g><g data-widget-id="3458764694180966438"><g width="430.29px" height="17px"  transform="translate(885.81, 1623.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1317538270815">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1317538270815)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.81, 1623.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="633.8310546875" textLength="633.8310546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">subfolder CLAUDE.md, path-​scoped rules</text></g></g></g><g data-widget-id="3458764694180966439"><g width="430.29px" height="17px"  transform="translate(885.6, 1731.76) scale(2.4285714285714284) rotate(0, 215.145, 8.5)"><svg
+	width="430.29"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:430.29px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1324551015218">
+		<rect
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="430.29"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1324551015218)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1044.99px" height="41.285714285714285px"  transform="translate(885.6, 1731.76) rotate(0, 522.495, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="657.322265625" textLength="657.322265625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">Hook output and notices from Claude Code</text></g></g></g><g data-widget-id="3458764694180966440"><g width="576.47px" height="17px"  transform="translate(509.66, 1909.16) scale(2.4285714285714284) rotate(0, 288.235, 8.5)"><svg
+	width="576.47"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:576.47px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="478900516066">
+		<rect
+			x="0"
+			y="0"
+			width="576.47"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="576.47"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#478900516066)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1399.9985714285715px" height="41.285714285714285px"  transform="translate(509.66, 1909.16) rotate(0, 699.9992857142857, 20.642857142857142)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="34" width="938.2207031249999" textLength="938.2207031249999" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="34" 
+				fill="#595959" direction="ltr" font-weight="bold">Space for new messages + output, minus autocompact buffer</text></g></g></g><g data-widget-id="3458764694181317078"><g width="24px" height="24px"  transform="translate(423, 2068) scale(1) rotate(0, 12, 12)"><svg
+	width="24"
+	height="24"
+	style="width:24px; height: 24px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1560562474486">
+		<ellipse cx="12" cy="12" rx="12" ry="12"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="12"
+			cy="12"
+			rx="12"
+			ry="12"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#8f7fee"
+			fill-opacity="1"
+			clip-path="url(#1560562474486)"
+		/>
+	</g>
+</svg>
+</g><g width="24px" height="24px"  transform="translate(423, 2068) rotate(0, 12, 12)"><g transform="translate(3.5147186257614287, 3.5147186257614287)"></g></g></g><g data-widget-id="3458764694181317079"><g width="247.69px" height="17px"  transform="translate(460.07, 2066.41) scale(1.8571428571428572) rotate(0, 123.845, 8.5)"><svg
+	width="247.69"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:247.69px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="997338549528">
+		<rect
+			x="0"
+			y="0"
+			width="247.69"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="247.69"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#997338549528)"
+		></rect>
+	</g>
+</svg>
+</g><g width="459.9957142857143px" height="31.571428571428573px"  transform="translate(460.07, 2066.41) rotate(0, 229.99785714285716, 15.785714285714286)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="26" width="283.4228515625" textLength="283.4228515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >Tool definitions + results</text></g></g></g><g data-widget-id="3458764694181317080"><g width="24px" height="24px"  transform="translate(933, 2068) scale(1) rotate(0, 12, 12)"><svg
+	width="24"
+	height="24"
+	style="width:24px; height: 24px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1376520642800">
+		<ellipse cx="12" cy="12" rx="12" ry="12"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="12"
+			cy="12"
+			rx="12"
+			ry="12"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#2dc75c"
+			fill-opacity="1"
+			clip-path="url(#1376520642800)"
+		/>
+	</g>
+</svg>
+</g><g width="24px" height="24px"  transform="translate(933, 2068) rotate(0, 12, 12)"><g transform="translate(3.5147186257614287, 3.5147186257614287)"></g></g></g><g data-widget-id="3458764694181317081"><g width="134.62px" height="17px"  transform="translate(969.57, 2066.41) scale(1.8571428571428572) rotate(0, 67.31, 8.5)"><svg
+	width="134.62"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:134.62px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="149911376676">
+		<rect
+			x="0"
+			y="0"
+			width="134.62"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="134.62"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#149911376676)"
+		></rect>
+	</g>
+</svg>
+</g><g width="250.00857142857146px" height="31.571428571428573px"  transform="translate(969.57, 2066.41) rotate(0, 125.00428571428573, 15.785714285714286)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="26" width="176.4521484375" textLength="176.4521484375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >System prompt</text></g></g></g><g data-widget-id="3458764694181317082"><g width="24px" height="24px"  transform="translate(1223, 2068) scale(1) rotate(0, 12, 12)"><svg
+	width="24"
+	height="24"
+	style="width:24px; height: 24px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="157376930115">
+		<ellipse cx="12" cy="12" rx="12" ry="12"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="12"
+			cy="12"
+			rx="12"
+			ry="12"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#fe9f4d"
+			fill-opacity="1"
+			clip-path="url(#157376930115)"
+		/>
+	</g>
+</svg>
+</g><g width="24px" height="24px"  transform="translate(1223, 2068) rotate(0, 12, 12)"><g transform="translate(3.5147186257614287, 3.5147186257614287)"></g></g></g><g data-widget-id="3458764694181317084"><g width="366.15px" height="17px"  transform="translate(1260.26, 2066.41) scale(1.8571428571428572) rotate(0, 183.075, 8.5)"><svg
+	width="366.15"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:366.15px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="150135011851">
+		<rect
+			x="0"
+			y="0"
+			width="366.15"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="366.15"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#150135011851)"
+		></rect>
+	</g>
+</svg>
+</g><g width="679.9928571428571px" height="31.571428571428573px"  transform="translate(1260.26, 2066.41) rotate(0, 339.99642857142857, 15.785714285714286)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="26" width="457.234375" textLength="457.234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >Inserted into messages by Claude Code</text></g></g></g><g data-widget-id="3458764694181317085"><g width="24px" height="24px"  transform="translate(423, 2122) scale(1) rotate(0, 12, 12)"><svg
+	width="24"
+	height="24"
+	style="width:24px; height: 24px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="440430880127">
+		<ellipse cx="12" cy="12" rx="12" ry="12"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="12"
+			cy="12"
+			rx="12"
+			ry="12"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#659df2"
+			fill-opacity="1"
+			clip-path="url(#440430880127)"
+		/>
+	</g>
+</svg>
+</g><g width="24px" height="24px"  transform="translate(423, 2122) rotate(0, 12, 12)"><g transform="translate(3.5147186257614287, 3.5147186257614287)"></g></g></g><g data-widget-id="3458764694181317086"><g width="161.54px" height="17px"  transform="translate(460.44, 2120.41) scale(1.8571428571428572) rotate(0, 80.77, 8.5)"><svg
+	width="161.54"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:161.54px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1770019420368">
+		<rect
+			x="0"
+			y="0"
+			width="161.54"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="161.54"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1770019420368)"
+		></rect>
+	</g>
+</svg>
+</g><g width="300.0028571428571px" height="31.571428571428573px"  transform="translate(460.44, 2120.41) rotate(0, 150.00142857142856, 15.785714285714286)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="26" width="132.9326171875" textLength="132.9326171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >Sent by you</text></g></g></g><g data-widget-id="3458764694181317087"><g width="24px" height="24px"  transform="translate(933, 2122) scale(1) rotate(0, 12, 12)"><svg
+	width="24"
+	height="24"
+	style="width:24px; height: 24px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1248503742009">
+		<ellipse cx="12" cy="12" rx="12" ry="12"></ellipse>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<ellipse
+			class="shape-element shape-element-ellipse"
+			cx="12"
+			cy="12"
+			rx="12"
+			ry="12"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="#ffdc4a"
+			fill-opacity="1"
+			clip-path="url(#1248503742009)"
+		/>
+	</g>
+</svg>
+</g><g width="24px" height="24px"  transform="translate(933, 2122) rotate(0, 12, 12)"><g transform="translate(3.5147186257614287, 3.5147186257614287)"></g></g></g><g data-widget-id="3458764694181317088"><g width="215.38px" height="17px"  transform="translate(969.88, 2120.41) scale(1.8571428571428572) rotate(0, 107.69, 8.5)"><svg
+	width="215.38"
+	height="17"
+	shape-border-width="shape-background"
+	style="width:215.38px; height: 17px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1661200638920">
+		<rect
+			x="0"
+			y="0"
+			width="215.38"
+			height="17"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#ffffff"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="215.38"
+			height="17"
+			rx="0"
+			ry="0"
+			clip-path="url(#1661200638920)"
+		></rect>
+	</g>
+</svg>
+</g><g width="399.99142857142857px" height="31.571428571428573px"  transform="translate(969.88, 2120.41) rotate(0, 199.99571428571429, 15.785714285714286)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="26" width="252.2939453125" textLength="252.2939453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Roboto", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="26" 
+				fill="#595959" direction="ltr" >Generated by the LLM</text></g></g></g></svg>
